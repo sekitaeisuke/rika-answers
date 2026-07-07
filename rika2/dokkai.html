@@ -1,0 +1,411 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><style>
+:root { --bg:#f7fdfb; --card:#fff; --ink:#22303a; --sub:#2f7d5f; --line:#cfe6df;
+        --brand:#2f8f7f; --ans:#c05a2b; --ansbg:#eef6f3; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#12181a; --card:#1b2427; --ink:#e2ede9; --sub:#7fc9b4; --line:#2b3a36;
+          --brand:#4fb59f; --ans:#e0925f; --ansbg:#182420; } }
+* { box-sizing:border-box; }
+body { font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP","Meiryo",sans-serif;
+       background:var(--bg); color:var(--ink); margin:0; padding:0 14px 60px; line-height:1.6;
+       -webkit-text-size-adjust:100%; }
+header { position:sticky; top:0; background:var(--bg); border-bottom:2px solid var(--line);
+         padding:10px 0; margin-bottom:8px; display:flex; gap:14px; align-items:center; font-size:14px; }
+header a { color:var(--brand); text-decoration:none; font-weight:bold; }
+h1 { font-size:20px; color:var(--sub); margin:14px 0 4px; }
+h2.unit { font-size:17px; color:var(--brand); margin:26px 0 8px; padding:8px 10px;
+          background:var(--ansbg); border-radius:8px; scroll-margin-top:60px; }
+.qa { display:flex; gap:8px; padding:7px 4px; border-bottom:1px dotted var(--line); font-size:15px; }
+.qno { color:var(--brand); font-weight:bold; min-width:2.2em; text-align:right; }
+.qtext { flex:1; }
+.ans { color:var(--ans); font-weight:bold; }
+.hint { color:var(--sub); font-size:12px; margin-left:6px; }
+.card { border:1.4px solid var(--line); border-radius:10px; padding:12px 14px; margin:14px 0; background:var(--card); }
+.tag { display:inline-block; background:var(--brand); color:#fff; font-size:12px; padding:2px 10px;
+       border-radius:12px; margin-bottom:6px; }
+.qhead { font-weight:bold; margin-bottom:4px; }
+.given { background:var(--ansbg); border-left:4px solid var(--brand); padding:6px 10px; margin:6px 0; font-size:13px; }
+.model { background:var(--ansbg); border-left:4px solid var(--ans); padding:8px 12px; margin-top:8px; border-radius:4px; }
+.answer { color:var(--ans); font-weight:bold; margin-top:6px; }
+.rubric { font-size:13px; color:var(--sub); margin-top:8px; }
+.rubric li { margin:3px 0; }
+.miss { font-size:13px; color:#c07a3a; margin-top:6px; }
+svg.fig { width:100%; max-width:460px; height:auto; display:block; margin:10px auto; background:#fffdf8; border-radius:6px; }
+table.rtbl { border-collapse:collapse; margin:10px auto; font-size:13px; }
+table.rtbl th, table.rtbl td { border:1px solid var(--line); padding:4px 10px; text-align:center; }
+table.rtbl th { background:var(--ansbg); }
+.tbl-cap { text-align:center; font-size:12px; color:var(--sub); margin-top:8px; }
+.toc a { display:block; padding:9px 12px; margin:6px 0; background:var(--card);
+         border:1px solid var(--line); border-radius:8px; color:var(--ink); text-decoration:none; }
+.toc .g { margin-top:22px; font-weight:bold; color:var(--sub); font-size:16px; }
+footer { color:var(--sub); font-size:12px; text-align:center; margin-top:30px; }
+</style><title>資料 解答</title></head><body><header><a href="../index.html">≡ 目次</a><span>中学2年 理科　解答</span></header><h1>資料・グラフ　模範解答・採点ポイント</h1><div class="card" id="d1"><div class="qhead">問1　表は銅を十分に加熱して酸化銅にしたときの質量を示している。銅の質量と化合した酸素の質量の比を、もっとも簡単な整数比で答えなさい。</div><div class="tbl-cap">銅を空気中で加熱したときの質量変化</div><table class="rtbl"><thead><tr><th>銅の質量[g]</th><th>加熱後の酸化銅の質量[g]</th></tr></thead><tbody><tr><td>0.40</td><td>0.50</td></tr><tr><td>0.80</td><td>1.00</td></tr><tr><td>1.20</td><td>1.50</td></tr><tr><td>1.60</td><td>2.00</td></tr><tr><td>2.00</td><td>2.50</td></tr></tbody></table><div class="model"><b>模範解答</b>　化合した酸素の質量は（酸化銅の質量−銅の質量）で求められる。例えば銅0.40gでは0.50−0.40＝0.10g。銅0.40g：酸素0.10g＝4：1。どの行でも同じ比になるので、銅：酸素＝4：1。</div><div class="rubric"><b>採点ポイント</b><ul><li>酸化銅の質量−銅の質量で化合した酸素を求めている</li><li>銅：酸素＝4：1と正しく答えている</li><li>最も簡単な整数比にしている</li></ul></div></div><div class="card" id="d2"><div class="qhead">問2　グラフはマグネシウムを加熱したときの、マグネシウムの質量と化合した酸素の質量の関係である。マグネシウム：酸素の質量比を最も簡単な整数比で求め、マグネシウム3.0gと過不足なく化合する酸素の質量を答えなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">1</text>
+<polyline points="52.0,216.0 149.0,176.0 246.0,136.0 343.0,96.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="216.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.30</text>
+<circle cx="149.0" cy="176.0" r="3" fill="#c0392b"/>
+<text x="149.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.60</text>
+<circle cx="246.0" cy="136.0" r="3" fill="#c0392b"/>
+<text x="246.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.90</text>
+<circle cx="343.0" cy="96.0" r="3" fill="#c0392b"/>
+<text x="343.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">1.20</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">1.50</text>
+<text x="52" y="16" font-size="11" fill="#666">（g）</text>
+</svg><div class="model"><b>模範解答</b>　グラフより、マグネシウム0.30gに酸素0.20gが化合している。0.30：0.20＝3：2なので、マグネシウム：酸素＝3：2。3.0gのときの酸素は3.0×2/3＝2.0g。</div><div class="rubric"><b>採点ポイント</b><ul><li>マグネシウム：酸素＝3：2と読み取っている</li><li>比例関係（原点を通る直線）に気づいている</li><li>3.0gに対する酸素2.0gを正しく計算している</li></ul></div></div><div class="card" id="d3"><div class="qhead">問3　表は密閉容器の中で炭酸水素ナトリウムと塩酸を反応させたときの、容器全体の質量を測定した結果である。反応前後で質量が変わらない理由と、ふたを開けると質量が減った理由をそれぞれ説明しなさい。</div><div class="tbl-cap">密閉容器内での炭酸水素ナトリウムと塩酸の反応前後の質量</div><table class="rtbl"><thead><tr><th>測定</th><th>容器全体の質量[g]</th></tr></thead><tbody><tr><td>反応前</td><td>85.0</td></tr><tr><td>反応後（密閉のまま）</td><td>85.0</td></tr><tr><td>ふたを開けた後</td><td>83.8</td></tr></tbody></table><div class="model"><b>模範解答</b>　反応前後で質量が変わらないのは、化学変化の前後で原子の組み合わせは変わるが、原子の種類と数は変わらないため（質量保存の法則）。ふたを開けると質量が減ったのは、発生した二酸化炭素が容器の外へ逃げたためである。</div><div class="rubric"><b>採点ポイント</b><ul><li>質量保存の法則（原子の種類と数が変わらない）に触れている</li><li>反応前後で質量が等しいことを説明している</li><li>ふたを開けると二酸化炭素が逃げるため軽くなると説明している</li></ul></div></div><div class="card" id="d4"><div class="qhead">問4　表は水を電気分解したときに両極で発生した気体の体積である。陰極側と陽極側の気体の体積比を答え、それぞれ何という気体かを書きなさい。</div><div class="tbl-cap">水の電気分解で発生した気体の体積</div><table class="rtbl"><thead><tr><th>時間[分]</th><th>陰極側の気体[cm³]</th><th>陽極側の気体[cm³]</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td></tr><tr><td>2</td><td>6</td><td>3</td></tr><tr><td>4</td><td>12</td><td>6</td></tr><tr><td>6</td><td>18</td><td>9</td></tr><tr><td>8</td><td>24</td><td>12</td></tr></tbody></table><div class="model"><b>模範解答</b>　陰極側：陽極側＝24：12＝2：1（どの時間でも2：1）。陰極側は水素、陽極側は酸素である。</div><div class="rubric"><b>採点ポイント</b><ul><li>体積比が2：1であると読み取っている</li><li>陰極側の気体が水素と答えている</li><li>陽極側の気体が酸素と答えている</li></ul></div></div><div class="card" id="d5"><div class="qhead">問5　表は鉄と硫黄が過不足なく反応して硫化鉄ができるときの質量関係である。鉄14.0gに硫黄を5.0gだけ混ぜて加熱したとき、反応せずに残る物質とその質量を求めなさい。</div><div class="tbl-cap">鉄と硫黄を混ぜて加熱したときの反応</div><table class="rtbl"><thead><tr><th>鉄の質量[g]</th><th>過不足なく反応する硫黄の質量[g]</th></tr></thead><tbody><tr><td>3.5</td><td>2.0</td></tr><tr><td>7.0</td><td>4.0</td></tr><tr><td>10.5</td><td>6.0</td></tr><tr><td>14.0</td><td>8.0</td></tr></tbody></table><div class="model"><b>模範解答</b>　鉄：硫黄＝7：4で反応する。鉄14.0gと過不足なく反応する硫黄は14.0×4/7＝8.0g。実際の硫黄は5.0gしかないので硫黄が全て反応し、鉄が余る。反応する鉄は5.0×7/4＝8.75g。残る鉄は14.0−8.75＝5.25g。よって鉄が5.25g残る。</div><div class="rubric"><b>採点ポイント</b><ul><li>鉄：硫黄＝7：4の比を読み取っている</li><li>硫黄5.0gが不足していて鉄が残ると判断している</li><li>残る鉄5.25g（約5.3g）を正しく計算している</li></ul></div></div><div class="card" id="d6"><div class="qhead">問6　グラフは同じ1.6gの銅とマグネシウムを、それぞれ十分に加熱したときに化合した酸素の質量である。同じ質量の金属でもマグネシウムのほうが多くの酸素と化合する理由を、それぞれの質量比（銅：酸素＝4：1、マグネシウム：酸素＝3：2）をもとに説明しなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">1</text>
+<rect x="89.0" y="173.1" width="117.0" height="70.9" fill="#5b8db8"/>
+<text x="147.5" y="169.1" font-size="10" fill="#333" text-anchor="middle">0.4</text>
+<text x="147.5" y="260.0" font-size="10" fill="#333" text-anchor="middle">銅1.6g</text>
+<rect x="284.0" y="54.4" width="117.0" height="189.6" fill="#5b8db8"/>
+<text x="342.5" y="50.4" font-size="10" fill="#333" text-anchor="middle">1.07</text>
+<text x="342.5" y="260.0" font-size="10" fill="#333" text-anchor="middle">マグネシウム1.6g</text>
+<text x="50" y="16" font-size="11" fill="#666">（g）</text>
+</svg><div class="model"><b>模範解答</b>　銅は4：1、マグネシウムは3：2の質量比で酸素と化合する。同じ1.6gでも、銅は1.6×1/4＝0.40gの酸素、マグネシウムは1.6×2/3＝約1.07gの酸素と化合する。マグネシウムのほうが同じ質量あたり酸素と化合する割合（比）が大きいため、より多くの酸素と化合する。</div><div class="rubric"><b>採点ポイント</b><ul><li>銅の酸素0.40gを比から計算している</li><li>マグネシウムの酸素約1.07gを比から計算している</li><li>マグネシウムのほうが単位質量あたり酸素と化合する割合が大きいと説明している</li></ul></div></div><div class="card" id="d7"><div class="qhead">問7　グラフは銅の質量と、十分に加熱してできた酸化銅の質量の関係である。このグラフが原点を通る直線になることは、化合する物質の質量についてどんなことを示しているか説明しなさい。また銅3.0gから得られる酸化銅の質量を求めなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">2</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">3</text>
+<polyline points="52.0,216.0 149.0,176.0 246.0,136.0 343.0,96.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="216.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.40</text>
+<circle cx="149.0" cy="176.0" r="3" fill="#c0392b"/>
+<text x="149.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.80</text>
+<circle cx="246.0" cy="136.0" r="3" fill="#c0392b"/>
+<text x="246.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">1.20</text>
+<circle cx="343.0" cy="96.0" r="3" fill="#c0392b"/>
+<text x="343.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">1.60</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">2.00</text>
+<text x="52" y="16" font-size="11" fill="#666">（g）</text>
+</svg><div class="model"><b>模範解答</b>　原点を通る直線であることは、銅の質量とできる酸化銅の質量が比例していること、すなわち銅と化合する酸素の質量が銅の質量に比例していることを示す（定比例の関係）。銅：酸化銅＝0.40：0.50＝4：5なので、銅3.0gからは3.0×5/4＝3.75gの酸化銅ができる。</div><div class="rubric"><b>採点ポイント</b><ul><li>原点を通る直線＝比例（一定の質量比で化合）と説明している</li><li>銅：酸化銅＝4：5を読み取っている</li><li>酸化銅3.75gを正しく計算している</li></ul></div></div><div class="card" id="d8"><div class="qhead">問8　表は酸化銀を加熱して銀に分解したときの質量である。酸化銀2.90gを加熱したときに発生した酸素の質量を求め、この反応で酸化銀が銀と酸素に分かれる変化を何というか答えなさい。</div><div class="tbl-cap">酸化銀を加熱したときの質量変化</div><table class="rtbl"><thead><tr><th>酸化銀の質量[g]</th><th>残った銀の質量[g]</th></tr></thead><tbody><tr><td>2.90</td><td>2.70</td></tr><tr><td>5.80</td><td>5.40</td></tr><tr><td>8.70</td><td>8.10</td></tr><tr><td>11.60</td><td>10.80</td></tr></tbody></table><div class="model"><b>模範解答</b>　発生した酸素の質量は酸化銀の質量−銀の質量＝2.90−2.70＝0.20g。1種類の物質が2種類以上の物質に分かれる変化なので、この変化を分解（熱分解）という。</div><div class="rubric"><b>採点ポイント</b><ul><li>酸素の質量0.20gを差から求めている</li><li>計算過程（酸化銀−銀）を示している</li><li>この変化を分解（熱分解）と答えている</li></ul></div></div><div class="card" id="d9"><div class="qhead">問9　表はスチールウール（鉄）を空気中で燃やしたときの、燃やす前後の質量である。燃やした後に質量が増えた理由を説明し、鉄と化合した酸素の質量を求めなさい。</div><div class="tbl-cap">スチールウール（鉄）を燃やす前後の質量</div><table class="rtbl"><thead><tr><th>測定</th><th>質量[g]</th></tr></thead><tbody><tr><td>燃やす前の鉄</td><td>2.80</td></tr><tr><td>燃やした後の物質</td><td>4.00</td></tr></tbody></table><div class="model"><b>模範解答</b>　燃やすと鉄が空気中の酸素と化合して酸化鉄ができるため、化合した酸素の分だけ質量が増える。化合した酸素の質量は4.00−2.80＝1.20g。</div><div class="rubric"><b>採点ポイント</b><ul><li>鉄が空気中の酸素と化合したため増えたと説明している</li><li>燃焼＝酸素との化合であることに触れている</li><li>化合した酸素1.20gを差から計算している</li></ul></div></div><div class="card" id="d10"><div class="qhead">問10　グラフは一定量のうすい塩酸に、加えるマグネシウムの質量を変えて発生した水素の体積を示している。マグネシウム0.4gと0.5gで水素の体積が同じになった理由を説明し、この塩酸と過不足なく反応するマグネシウムの質量を答えなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">115</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">230</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">345</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">460</text>
+<rect x="65.6" y="196.6" width="46.8" height="47.4" fill="#5b8db8"/>
+<text x="89.0" y="192.6" font-size="10" fill="#333" text-anchor="middle">100</text>
+<text x="89.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">Mg 0.1g</text>
+<rect x="143.6" y="149.2" width="46.8" height="94.8" fill="#5b8db8"/>
+<text x="167.0" y="145.2" font-size="10" fill="#333" text-anchor="middle">200</text>
+<text x="167.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">Mg 0.2g</text>
+<rect x="221.6" y="101.8" width="46.8" height="142.2" fill="#5b8db8"/>
+<text x="245.0" y="97.8" font-size="10" fill="#333" text-anchor="middle">300</text>
+<text x="245.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">Mg 0.3g</text>
+<rect x="299.6" y="54.4" width="46.8" height="189.6" fill="#5b8db8"/>
+<text x="323.0" y="50.4" font-size="10" fill="#333" text-anchor="middle">400</text>
+<text x="323.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">Mg 0.4g</text>
+<rect x="377.6" y="54.4" width="46.8" height="189.6" fill="#5b8db8"/>
+<text x="401.0" y="50.4" font-size="10" fill="#333" text-anchor="middle">400</text>
+<text x="401.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">Mg 0.5g</text>
+<text x="50" y="16" font-size="11" fill="#666">（cm³）</text>
+</svg><div class="model"><b>模範解答</b>　0.3gまではマグネシウムの質量に比例して水素が増えるが、0.4g以上では塩酸のほうが先になくなり、マグネシウムが余るため水素の体積が増えず一定になる。0.3gで300cm³、0.4gで400cm³なので、水素が最大400cm³になる境目、すなわちマグネシウム0.4gがこの塩酸と過不足なく反応する質量である。</div><div class="rubric"><b>採点ポイント</b><ul><li>途中から塩酸が不足しマグネシウムが余るため一定になると説明している</li><li>比例部分と一定部分の意味を区別している</li><li>過不足なく反応するマグネシウムを0.4gと答えている</li></ul></div></div><div class="card" id="d11"><div class="qhead">問11　40℃で「変化しなかった」理由を、だ液が最もよくはたらく温度と体温を関連づけて説明せよ。また、0℃と80℃で青紫色になった理由のちがいも述べよ。</div><div class="tbl-cap">だ液のはたらきと温度（デンプン液にだ液を加え10分後）</div><table class="rtbl"><thead><tr><th>試験管の温度</th><th>ヨウ素液の反応</th></tr></thead><tbody><tr><td>0℃</td><td>青紫色に変化した</td></tr><tr><td>40℃</td><td>変化しなかった</td></tr><tr><td>80℃</td><td>青紫色に変化した</td></tr></tbody></table><div class="model"><b>模範解答</b>　だ液にふくまれる消化酵素（アミラーゼ）は体温に近い40℃前後で最もよくはたらき、デンプンを分解したため、ヨウ素液が反応しなかった。0℃では低温で酵素のはたらきが鈍くなりデンプンが残ったが、加熱すれば再びはたらく。80℃では高温で酵素が変性してはたらきを失い、冷やしてももとに戻らない点が0℃とちがう。</div><div class="rubric"><b>採点ポイント</b><ul><li>40℃（体温付近）で最もよくはたらくと述べている</li><li>40℃はデンプンが分解されたためヨウ素液が反応しないと説明</li><li>0℃は低温で酵素のはたらきが鈍いと説明</li><li>80℃は高温で酵素が変性しもとに戻らない点を0℃と区別</li></ul></div></div><div class="card" id="d12"><div class="qhead">問12　AとBを比べる対照実験からわかることを、ヨウ素液とベネジクト液それぞれの結果にふれて説明せよ。</div><div class="tbl-cap">だ液のはたらきを調べる対照実験（40℃で10分後）</div><table class="rtbl"><thead><tr><th>試験管</th><th>加えたもの</th><th>ヨウ素液</th><th>ベネジクト液（加熱後）</th></tr></thead><tbody><tr><td>A</td><td>デンプン液＋だ液</td><td>変化なし</td><td>赤褐色の沈殿ができた</td></tr><tr><td>B</td><td>デンプン液＋水</td><td>青紫色になった</td><td>変化なし</td></tr></tbody></table><div class="model"><b>模範解答</b>　Aはヨウ素液が変化せずデンプンがなくなったこと、ベネジクト液で赤褐色の沈殿ができ糖ができたことがわかる。Bはデンプンが残り糖はできていない。AとBのちがいはだ液があるかないかだけなので、だ液のはたらきによってデンプンが糖（麦芽糖）に分解されたといえる。</div><div class="rubric"><b>採点ポイント</b><ul><li>Aはヨウ素液変化なし＝デンプンが分解されたと読み取る</li><li>Aはベネジクト液赤褐色＝糖ができたと読み取る</li><li>Bは変化なし＝デンプンのままと読み取る</li><li>ちがいはだ液の有無で、だ液がデンプンを糖に変えたと結論</li></ul></div></div><div class="card" id="d13"><div class="qhead">問13　最も多い成分の名称とそのはたらきを答えよ。また、赤血球が酸素を運べるのは何という物質のはたらきによるか答え、その物質のはたらきを説明せよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<path d="M150,150 L150.0,40.0 A110,110 0 1 1 116.0,254.6 Z" fill="#5b8db8" stroke="#fff"/>
+<rect x="300" y="29" width="14" height="14" fill="#5b8db8"/>
+<text x="320" y="40" font-size="12" fill="#333">血しょう 55%</text>
+<path d="M150,150 L116.0,254.6 A110,110 0 0 1 143.1,40.2 Z" fill="#c0873f" stroke="#fff"/>
+<rect x="300" y="55" width="14" height="14" fill="#c0873f"/>
+<text x="320" y="66" font-size="12" fill="#333">赤血球 44%</text>
+<path d="M150,150 L143.1,40.2 A110,110 0 0 1 150.0,40.0 Z" fill="#6fa96f" stroke="#fff"/>
+<rect x="300" y="81" width="14" height="14" fill="#6fa96f"/>
+<text x="320" y="92" font-size="12" fill="#333">白血球・血小板 1%</text>
+</svg><div class="model"><b>模範解答</b>　最も多いのは血しょうで、養分・不要物・二酸化炭素などをとかして運ぶ液体成分である。赤血球にはヘモグロビンという赤い物質がふくまれ、酸素の多い肺では酸素と結びつき、酸素の少ない全身の組織では酸素をはなすため、酸素を運ぶことができる。</div><div class="rubric"><b>採点ポイント</b><ul><li>最も多い成分は血しょう</li><li>血しょうは養分や不要物などを運ぶと説明</li><li>酸素を運ぶ物質はヘモグロビン</li><li>酸素の多い所で結合・少ない所で解離すると説明</li></ul></div></div><div class="card" id="d14"><div class="qhead">問14　酸素を最も多くふくむ血管はどれか。肺動脈から肺静脈へ酸素の量が大きく増える理由を説明せよ。また、肺動脈を流れるのは動脈血・静脈血のどちらか答えよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">29</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">57</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">86</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">115</text>
+<rect x="69.5" y="168.2" width="58.5" height="75.8" fill="#5b8db8"/>
+<text x="98.8" y="164.2" font-size="10" fill="#333" text-anchor="middle">40</text>
+<text x="98.8" y="260.0" font-size="10" fill="#333" text-anchor="middle">肺動脈</text>
+<rect x="167.0" y="54.4" width="58.5" height="189.6" fill="#5b8db8"/>
+<text x="196.2" y="50.4" font-size="10" fill="#333" text-anchor="middle">100</text>
+<text x="196.2" y="260.0" font-size="10" fill="#333" text-anchor="middle">肺静脈</text>
+<rect x="264.5" y="54.4" width="58.5" height="189.6" fill="#5b8db8"/>
+<text x="293.8" y="50.4" font-size="10" fill="#333" text-anchor="middle">100</text>
+<text x="293.8" y="260.0" font-size="10" fill="#333" text-anchor="middle">大動脈</text>
+<rect x="362.0" y="168.2" width="58.5" height="75.8" fill="#5b8db8"/>
+<text x="391.2" y="164.2" font-size="10" fill="#333" text-anchor="middle">40</text>
+<text x="391.2" y="260.0" font-size="10" fill="#333" text-anchor="middle">大静脈</text>
+<text x="50" y="16" font-size="11" fill="#666">（相対値）</text>
+</svg><div class="model"><b>模範解答</b>　酸素を最も多くふくむのは肺静脈（大動脈も同じ量）。肺動脈から肺静脈へ酸素が増えるのは、肺の肺胞で二酸化炭素をわたし酸素を取り入れるガス交換が行われるためである。肺動脈には全身からもどってきた酸素の少ない静脈血が流れている。</div><div class="rubric"><b>採点ポイント</b><ul><li>酸素最多は肺静脈（大動脈）と読み取る</li><li>肺（肺胞）でのガス交換で酸素が増えると説明</li><li>肺動脈を流れるのは静脈血</li><li>動脈血＝酸素の多い血という理解がある</li></ul></div></div><div class="card" id="d15"><div class="qhead">問15　吸う息とはく息を比べて、割合が減った気体と増えた気体をそれぞれ答え、その変化が体のどこで、何のために起こるかを説明せよ。</div><div class="tbl-cap">吸う息とはく息にふくまれる気体の割合〔％〕</div><table class="rtbl"><thead><tr><th>気体</th><th>吸う息</th><th>はく息</th></tr></thead><tbody><tr><td>窒素</td><td>78</td><td>78</td></tr><tr><td>酸素</td><td>21</td><td>16</td></tr><tr><td>二酸化炭素</td><td>0.04</td><td>4</td></tr></tbody></table><div class="model"><b>模範解答</b>　減ったのは酸素、増えたのは二酸化炭素である。これは肺の肺胞で血液と空気の間でガス交換が行われ、酸素が血液に取り入れられ、血液中の二酸化炭素が空気中に出されるためである。取り入れた酸素は、全身の細胞が養分を分解してエネルギーを取り出す（細胞の呼吸）のに使われる。</div><div class="rubric"><b>採点ポイント</b><ul><li>減った気体＝酸素、増えた気体＝二酸化炭素</li><li>肺（肺胞）でガス交換が起こると説明</li><li>酸素は血液に取り込まれ二酸化炭素は出されると説明</li><li>酸素は細胞の呼吸でエネルギーを取り出すのに使うと説明</li></ul></div></div><div class="card" id="d16"><div class="qhead">問16　運動直後に脈拍数が増えた理由を、筋肉の細胞が必要とするものと関連づけて説明せよ。また、運動をやめたあと脈拍数がどう変化するかグラフから読み取れ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">37</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">75</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">112</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">150</text>
+<polyline points="52.0,148.3 149.0,56.0 246.0,94.5 343.0,125.2 440.0,145.2" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="148.3" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">安静時</text>
+<circle cx="149.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="149.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">運動直後</text>
+<circle cx="246.0" cy="94.5" r="3" fill="#c0392b"/>
+<text x="246.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">3分後</text>
+<circle cx="343.0" cy="125.2" r="3" fill="#c0392b"/>
+<text x="343.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">6分後</text>
+<circle cx="440.0" cy="145.2" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">9分後</text>
+<text x="52" y="16" font-size="11" fill="#666">（回/分）</text>
+</svg><div class="model"><b>模範解答</b>　運動をすると筋肉の細胞が多くのエネルギーを必要とし、そのために酸素や養分を多く送り、二酸化炭素を運び出す必要がある。そこで心臓の拍動が速くなり脈拍数が増える。運動をやめると必要量が減るため、脈拍数は時間とともにしだいに減り、9分後には安静時（70回/分）に近い72回/分にもどっている。</div><div class="rubric"><b>採点ポイント</b><ul><li>運動で筋肉の細胞が多くのエネルギー（酸素・養分）を必要とすると説明</li><li>心臓の拍動が速くなり血液を多く送るため脈拍が増えると説明</li><li>運動後は時間とともに減少すると読み取る</li><li>安静時に近い値へもどると数値で読み取る</li></ul></div></div><div class="card" id="d17"><div class="qhead">問17　デンプンを最初に分解する消化液はどれか。タンパク質を分解する消化酵素をふくむ消化液を答えよ。また、だ液・胃液・すい液を、食物が消化管を通る順に並べよ。</div><div class="tbl-cap">消化液にふくまれる消化酵素とはたらく養分</div><table class="rtbl"><thead><tr><th>消化液</th><th>おもな消化酵素</th><th>はたらく養分</th></tr></thead><tbody><tr><td>だ液</td><td>アミラーゼ</td><td>デンプン</td></tr><tr><td>胃液</td><td>ペプシン</td><td>タンパク質</td></tr><tr><td>すい液</td><td>リパーゼなど</td><td>脂肪など</td></tr></tbody></table><div class="model"><b>模範解答</b>　デンプンを最初に分解するのはだ液（アミラーゼ）である。タンパク質を分解する消化酵素をふくむのは胃液（ペプシン）。食物は口→胃→小腸の順に通るので、はたらく順はだ液→胃液→すい液となる。</div><div class="rubric"><b>採点ポイント</b><ul><li>デンプンを最初に分解するのはだ液</li><li>タンパク質を分解するのは胃液（ペプシン）</li><li>順序はだ液→胃液→すい液</li><li>表を正しく読み取っている</li></ul></div></div><div class="card" id="d18"><div class="qhead">問18　Aで青色になった理由を光合成と関連づけて説明せよ。Bが黄色になった理由も答えよ。また、CをAやBと比べる目的を述べよ。</div><div class="tbl-cap">BTB溶液に息をふきこみ緑色にして光を当てた実験（数時間後）</div><table class="rtbl"><thead><tr><th>試験管</th><th>中身</th><th>結果</th></tr></thead><tbody><tr><td>A</td><td>オオカナダモ＋光あり</td><td>青色になった</td></tr><tr><td>B</td><td>オオカナダモ＋光なし（暗所）</td><td>黄色になった</td></tr><tr><td>C</td><td>水草なし＋光あり</td><td>緑色のまま</td></tr></tbody></table><div class="model"><b>模範解答</b>　BTB溶液は二酸化炭素が減るとアルカリ性になり青色になる。Aでは光が当たりオオカナダモが光合成をして二酸化炭素を吸収したため、水中の二酸化炭素が減って青色になった。Bでは光がなく光合成ができず、呼吸で出された二酸化炭素がふえて酸性になり黄色になった。Cは水草を入れない対照実験で、色の変化が水草のはたらきによることを確かめるためである。</div><div class="rubric"><b>採点ポイント</b><ul><li>青色＝二酸化炭素が減った（光合成で吸収）と説明</li><li>黄色＝呼吸で二酸化炭素がふえた（光合成できない）と説明</li><li>Cは対照実験で水草のはたらきを確かめるためと説明</li><li>BTBの色と二酸化炭素の増減を対応づけている</li></ul></div></div><div class="card" id="d19"><div class="qhead">問19　葉の裏側からの蒸散量は何cm³か、計算式とともに求めよ。また、その結果は気孔の分布についてどのようなことを示すか説明せよ。</div><div class="tbl-cap">葉のついた枝を水にさし水の減少量を調べる実験〔cm³〕</div><table class="rtbl"><thead><tr><th>装置</th><th>処理</th><th>水の減少量</th></tr></thead><tbody><tr><td>A</td><td>何も塗らない</td><td>5.6</td></tr><tr><td>B</td><td>葉の裏にワセリンを塗る</td><td>2.0</td></tr><tr><td>C</td><td>葉の表にワセリンを塗る</td><td>4.5</td></tr><tr><td>D</td><td>葉をすべて取る</td><td>0.9</td></tr></tbody></table><div class="model"><b>模範解答</b>　Bは葉の裏にワセリンを塗り裏からの蒸散を止めているので、裏からの蒸散量＝A−B＝5.6−2.0＝3.6cm³。裏からの蒸散量（3.6）が表からの蒸散量（A−C＝1.1）より多いことから、水蒸気の出口である気孔は葉の表側より裏側に多く分布していることがわかる。</div><div class="rubric"><b>採点ポイント</b><ul><li>裏の蒸散量＝A−B＝5.6−2.0＝3.6cm³</li><li>計算式が正しい</li><li>気孔は葉の裏に多く分布していると結論</li><li>蒸散が気孔で起こることをふまえている</li></ul></div></div><div class="card" id="d20"><div class="qhead">問20　動物Xと動物Yのうち、肉食動物と考えられるのはどちらか。歯の特徴を根拠に、それぞれの動物の食物との関係を説明せよ。</div><div class="tbl-cap">2種類の哺乳類の歯の数〔本〕</div><table class="rtbl"><thead><tr><th>歯の種類</th><th>動物X</th><th>動物Y</th></tr></thead><tbody><tr><td>門歯（前歯）</td><td>6</td><td>12</td></tr><tr><td>犬歯</td><td>4</td><td>0</td></tr><tr><td>臼歯（奥歯）</td><td>16</td><td>24</td></tr></tbody></table><div class="model"><b>模範解答</b>　肉食動物と考えられるのは動物Xである。Xは犬歯が発達しており、獲物をとらえて肉を切りさくのに適している。草食動物である動物Yは犬歯がなく、門歯（前歯）が多くて草をかみ切り、臼歯が多く平らで草をすりつぶすのに適している。このように歯の形は食物に合わせて発達している。</div><div class="rubric"><b>採点ポイント</b><ul><li>肉食動物は動物X（犬歯が発達）と判断</li><li>犬歯は獲物を捕らえ肉をさくのに適すと説明</li><li>草食のYは門歯・臼歯が発達していると読み取る</li><li>門歯でかみ切り臼歯ですりつぶすと食物と結びつけて説明</li></ul></div></div><div class="card" id="d21"><div class="qhead">問21　この表から、電圧と電流の間にどのような関係があるといえるか答えなさい。また、この抵抗器の抵抗の大きさは何Ωか、オームの法則を使って求めなさい。</div><div class="tbl-cap">抵抗器に加えた電圧と流れた電流</div><table class="rtbl"><thead><tr><th>電圧[V]</th><th>電流[A]</th></tr></thead><tbody><tr><td>1.0</td><td>0.05</td></tr><tr><td>2.0</td><td>0.10</td></tr><tr><td>3.0</td><td>0.15</td></tr><tr><td>4.0</td><td>0.20</td></tr><tr><td>5.0</td><td>0.25</td></tr></tbody></table><div class="model"><b>模範解答</b>　電流は電圧に比例している（電圧を2倍、3倍にすると電流も2倍、3倍になる）。これはオームの法則が成り立っていることを示す。抵抗＝電圧÷電流＝1.0V÷0.05A＝20Ω（どの行で計算しても20Ω）。</div><div class="rubric"><b>採点ポイント</b><ul><li>電流が電圧に比例している（オームの法則が成り立つ）と読み取れている</li><li>抵抗＝電圧÷電流の関係を使っている</li><li>抵抗の値20Ωを正しく求めている</li></ul></div></div><div class="card" id="d22"><div class="qhead">問22　抵抗器AとBのうち、抵抗が大きいのはどちらか。理由を、同じ電圧のときの電流の大きさにふれて説明し、それぞれの抵抗の値も求めなさい。</div><div class="tbl-cap">2つの抵抗器A・Bの電圧と電流</div><table class="rtbl"><thead><tr><th>電圧[V]</th><th>Aの電流[A]</th><th>Bの電流[A]</th></tr></thead><tbody><tr><td>1.0</td><td>0.10</td><td>0.05</td></tr><tr><td>2.0</td><td>0.20</td><td>0.10</td></tr><tr><td>3.0</td><td>0.30</td><td>0.15</td></tr><tr><td>4.0</td><td>0.40</td><td>0.20</td></tr><tr><td>5.0</td><td>0.50</td><td>0.25</td></tr></tbody></table><div class="model"><b>模範解答</b>　抵抗が大きいのはB。同じ電圧を加えたとき、Bのほうが流れる電流が小さいから（抵抗が大きいほど電流は流れにくい）。抵抗の値はA＝1.0÷0.10＝10Ω、B＝1.0÷0.05＝20Ω。</div><div class="rubric"><b>採点ポイント</b><ul><li>抵抗が大きいのはBと答えている</li><li>同じ電圧で電流が小さいほど抵抗が大きい、と理由を述べている</li><li>A＝10Ω・B＝20Ωを正しく求めている</li></ul></div></div><div class="card" id="d23"><div class="qhead">問23　この表から、1分あたり水温が何℃上がっているか読み取りなさい。また、水の上昇温度と加熱時間の間にはどのような関係があるといえるか答えなさい。</div><div class="tbl-cap">電熱線で100gの水を加熱したときの時間と水温</div><table class="rtbl"><thead><tr><th>時間[分]</th><th>水温[℃]</th></tr></thead><tbody><tr><td>0</td><td>20.0</td></tr><tr><td>1</td><td>23.0</td></tr><tr><td>2</td><td>26.0</td></tr><tr><td>3</td><td>29.0</td></tr><tr><td>4</td><td>32.0</td></tr><tr><td>5</td><td>35.0</td></tr></tbody></table><div class="model"><b>模範解答</b>　1分あたり3.0℃ずつ上がっている（23−20＝3、26−23＝3…と一定）。水の上昇温度は加熱時間に比例している。</div><div class="rubric"><b>採点ポイント</b><ul><li>1分あたり3.0℃の上昇と読み取れている</li><li>毎分一定の割合で上がっていることに気づいている</li><li>上昇温度が時間に比例していると答えている</li></ul></div></div><div class="card" id="d24"><div class="qhead">問24　このグラフのうち、100Vで使ったとき最も大きな電流が流れる器具はどれか答えなさい。またその器具に流れる電流はおよそ何Aか、電力＝電圧×電流の関係を使って求めなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">402</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">805</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">1207</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">1610</text>
+<rect x="65.6" y="242.9" width="46.8" height="1.1" fill="#5b8db8"/>
+<text x="89.0" y="238.9" font-size="10" fill="#333" text-anchor="middle">8</text>
+<text x="89.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">LED電球</text>
+<rect x="143.6" y="237.2" width="46.8" height="6.8" fill="#5b8db8"/>
+<text x="167.0" y="233.2" font-size="10" fill="#333" text-anchor="middle">50</text>
+<text x="167.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">ノートPC</text>
+<rect x="221.6" y="54.4" width="46.8" height="189.6" fill="#5b8db8"/>
+<text x="245.0" y="50.4" font-size="10" fill="#333" text-anchor="middle">1400</text>
+<text x="245.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">電子レンジ</text>
+<rect x="299.6" y="81.5" width="46.8" height="162.5" fill="#5b8db8"/>
+<text x="323.0" y="77.5" font-size="10" fill="#333" text-anchor="middle">1200</text>
+<text x="323.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">ヘアドライヤー</text>
+<rect x="377.6" y="122.1" width="46.8" height="121.9" fill="#5b8db8"/>
+<text x="401.0" y="118.1" font-size="10" fill="#333" text-anchor="middle">900</text>
+<text x="401.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">電気ポット</text>
+<text x="50" y="16" font-size="11" fill="#666">（W）</text>
+</svg><div class="model"><b>模範解答</b>　最も大きな電流が流れるのは、消費電力が最大の電子レンジ。電流＝電力÷電圧＝1400W÷100V＝14A。</div><div class="rubric"><b>採点ポイント</b><ul><li>消費電力が最大の電子レンジを選んでいる</li><li>電流＝電力÷電圧の関係を使っている</li><li>電流14Aを正しく求めている</li></ul></div></div><div class="card" id="d25"><div class="qhead">問25　この表から、電熱線の電力と水の上昇温度の間にどのような関係があるといえるか答えなさい。この関係から、電力が10Wのときの上昇温度を予想しなさい。</div><div class="tbl-cap">電熱線に加えた電力と5分後の水の上昇温度（水100g）</div><table class="rtbl"><thead><tr><th>電力[W]</th><th>上昇温度[℃]</th></tr></thead><tbody><tr><td>2</td><td>1.5</td></tr><tr><td>4</td><td>3.0</td></tr><tr><td>6</td><td>4.5</td></tr><tr><td>8</td><td>6.0</td></tr></tbody></table><div class="model"><b>模範解答</b>　上昇温度は電力に比例している（電力2倍で上昇温度も2倍）。1Wあたり0.75℃上がるので、10Wでは0.75×10＝7.5℃と予想できる。</div><div class="rubric"><b>採点ポイント</b><ul><li>上昇温度が電力に比例していると読み取れている</li><li>比例関係を根拠に予想している</li><li>10Wで7.5℃と正しく予想している</li></ul></div></div><div class="card" id="d26"><div class="qhead">問26　このグラフの傾きから、電熱線の抵抗を求めなさい。また、グラフが原点を通る直線になることは何を表しているか説明しなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">1</text>
+<polyline points="52.0,256.0 129.6,216.0 207.2,176.0 284.8,136.0 362.4,96.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="216.0" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">1</text>
+<circle cx="207.2" cy="176.0" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">2</text>
+<circle cx="284.8" cy="136.0" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">3</text>
+<circle cx="362.4" cy="96.0" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">4</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">5</text>
+<text x="52" y="16" font-size="11" fill="#666">（A）</text>
+</svg><div class="model"><b>模範解答</b>　グラフより電圧4Vのとき電流1.00Aなので、抵抗＝4÷1.00＝4Ω。原点を通る直線は、電流が電圧に比例している（オームの法則が成り立つ）ことを表している。</div><div class="rubric"><b>採点ポイント</b><ul><li>グラフから電圧と電流の値を正しく読み取っている</li><li>抵抗＝電圧÷電流＝4Ωを求めている</li><li>原点を通る直線＝電流が電圧に比例することを説明している</li></ul></div></div><div class="card" id="d27"><div class="qhead">問27　この表は10Ωと20Ωの抵抗器を直列につないだ回路の測定結果である。直列回路の電流と電圧について、この表から読み取れるきまりを2つ答えなさい。</div><div class="tbl-cap">直列回路の各点で測定した電流と各抵抗器の電圧</div><table class="rtbl"><thead><tr><th>測定箇所</th><th>電流[A]</th><th>電圧[V]</th></tr></thead><tbody><tr><td>抵抗器A(10Ω)</td><td>0.20</td><td>2.0</td></tr><tr><td>抵抗器B(20Ω)</td><td>0.20</td><td>4.0</td></tr><tr><td>回路全体</td><td>0.20</td><td>6.0</td></tr></tbody></table><div class="model"><b>模範解答</b>　①電流はどの点でも同じ大きさ（すべて0.20A）である。②各抵抗器の電圧の和（2.0＋4.0＝6.0V）が全体の電圧（電源の電圧）に等しい。</div><div class="rubric"><b>採点ポイント</b><ul><li>直列では電流がどこでも等しいと読み取れている</li><li>各部の電圧の和が全体の電圧に等しいと読み取れている</li><li>表の数値を根拠にしている</li></ul></div></div><div class="card" id="d28"><div class="qhead">問28　この表は10Ωと20Ωの抵抗器を並列につないだ回路の結果である。各抵抗器に加わる電圧は何Vか答えなさい。また、幹線を流れる全体の電流と枝路の電流の関係を説明しなさい。</div><div class="tbl-cap">並列回路の各枝路に流れる電流（電源6V）</div><table class="rtbl"><thead><tr><th>枝路</th><th>抵抗[Ω]</th><th>電流[A]</th></tr></thead><tbody><tr><td>抵抗器A</td><td>10</td><td>0.60</td></tr><tr><td>抵抗器B</td><td>20</td><td>0.30</td></tr><tr><td>幹線(全体)</td><td>—</td><td>0.90</td></tr></tbody></table><div class="model"><b>模範解答</b>　並列なので各抵抗器には電源と同じ6Vが加わる（A：6÷10＝0.60A、B：6÷20＝0.30Aと一致）。全体の電流0.90Aは、各枝路の電流の和（0.60＋0.30＝0.90A）に等しい。</div><div class="rubric"><b>採点ポイント</b><ul><li>各抵抗器に電源と同じ6Vが加わると答えている</li><li>枝路の電流の和が全体の電流に等しいと説明している</li><li>表の数値と計算が対応している</li></ul></div></div><div class="card" id="d29"><div class="qhead">問29　表の18Wの電熱線が水にあたえた熱量（電力量）は何Jか求めなさい。また、電力が2倍・3倍になると上昇温度がどうなるかにふれて、発熱量と電力の関係を説明しなさい。</div><div class="tbl-cap">同じ量の水を異なる電力で1分間加熱したときの上昇温度</div><table class="rtbl"><thead><tr><th>電力[W]</th><th>加熱時間[s]</th><th>上昇温度[℃]</th></tr></thead><tbody><tr><td>6</td><td>60</td><td>0.9</td></tr><tr><td>9</td><td>60</td><td>1.4</td></tr><tr><td>18</td><td>60</td><td>2.7</td></tr></tbody></table><div class="model"><b>模範解答</b>　電力量（熱量）＝電力×時間＝18W×60s＝1080J。表より電力を2倍・3倍にすると上昇温度もほぼ2倍・3倍になっており、同じ時間では発熱量は電力に比例するといえる。</div><div class="rubric"><b>採点ポイント</b><ul><li>電力量＝電力×時間の式を使っている</li><li>1080Jを正しく求めている（単位J）</li><li>発熱量が電力に比例することを表の数値で説明している</li></ul></div></div><div class="card" id="d30"><div class="qhead">問30　コイルの近くで棒磁石のN極を出し入れすると、検流計の針が振れて電流が流れた。この現象を何というか答えなさい。また、この電流をより大きくする方法を、磁石やコイルの条件を変える観点から2つ答えなさい。</div><div class="model"><b>模範解答</b>　この現象を電磁誘導といい、流れる電流を誘導電流という。大きくする方法：①磁石を速く動かす（磁界の変化を速くする）、②磁力の強い磁石を使う、③コイルの巻数を多くする（このうち2つ）。</div><div class="rubric"><b>採点ポイント</b><ul><li>現象を電磁誘導（誘導電流）と答えている</li><li>誘導電流を大きくする方法を2つ挙げている</li><li>磁石を速く動かす・強い磁石・巻数を増やす等の妥当な内容である</li></ul></div></div><div class="card" id="d31"><div class="qhead">問31　気温20℃で、空気1m³中に12.8gの水蒸気をふくんでいる空気がある。この空気を冷やしていくとき、露点は何℃か。グラフから読み取って求めよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">9</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">17</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">26</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">35</text>
+<polyline points="52.0,224.4 116.7,211.3 181.3,194.2 246.0,171.8 310.7,142.2 375.3,104.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="224.4" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="116.7" cy="211.3" r="3" fill="#c0392b"/>
+<text x="116.7" y="272.0" font-size="9" fill="#333" text-anchor="middle">5</text>
+<circle cx="181.3" cy="194.2" r="3" fill="#c0392b"/>
+<text x="181.3" y="272.0" font-size="9" fill="#333" text-anchor="middle">10</text>
+<circle cx="246.0" cy="171.8" r="3" fill="#c0392b"/>
+<text x="246.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">15</text>
+<circle cx="310.7" cy="142.2" r="3" fill="#c0392b"/>
+<text x="310.7" y="272.0" font-size="9" fill="#333" text-anchor="middle">20</text>
+<circle cx="375.3" cy="104.0" r="3" fill="#c0392b"/>
+<text x="375.3" y="272.0" font-size="9" fill="#333" text-anchor="middle">25</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">30</text>
+<text x="52" y="16" font-size="11" fill="#666">（g/m³）</text>
+</svg><div class="model"><b>模範解答</b>　飽和水蒸気量が12.8g/m³になる温度をグラフで探すと15℃である。冷やしていくと15℃で飽和し、それより低くなると水滴ができ始めるので、露点は15℃。</div><div class="rubric"><b>採点ポイント</b><ul><li>露点を15℃と答えている</li><li>飽和水蒸気量が水蒸気量(12.8g/m³)と等しくなる温度を読み取る手順を示している</li><li>露点＝凝結が始まる（飽和する）温度という理解が示されている</li></ul></div></div><div class="card" id="d32"><div class="qhead">問32　上のグラフを使い、気温20℃・水蒸気量12.8g/m³の空気の湿度を求めよ。答えは小数第1位を四捨五入して整数で書け。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">9</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">17</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">26</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">35</text>
+<polyline points="52.0,224.4 116.7,211.3 181.3,194.2 246.0,171.8 310.7,142.2 375.3,104.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="224.4" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="116.7" cy="211.3" r="3" fill="#c0392b"/>
+<text x="116.7" y="272.0" font-size="9" fill="#333" text-anchor="middle">5</text>
+<circle cx="181.3" cy="194.2" r="3" fill="#c0392b"/>
+<text x="181.3" y="272.0" font-size="9" fill="#333" text-anchor="middle">10</text>
+<circle cx="246.0" cy="171.8" r="3" fill="#c0392b"/>
+<text x="246.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">15</text>
+<circle cx="310.7" cy="142.2" r="3" fill="#c0392b"/>
+<text x="310.7" y="272.0" font-size="9" fill="#333" text-anchor="middle">20</text>
+<circle cx="375.3" cy="104.0" r="3" fill="#c0392b"/>
+<text x="375.3" y="272.0" font-size="9" fill="#333" text-anchor="middle">25</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">30</text>
+<text x="52" y="16" font-size="11" fill="#666">（g/m³）</text>
+</svg><div class="model"><b>模範解答</b>　20℃の飽和水蒸気量はグラフより17.3g/m³。湿度＝12.8÷17.3×100＝73.9…≒74%。</div><div class="rubric"><b>採点ポイント</b><ul><li>20℃の飽和水蒸気量17.3g/m³をグラフから読み取っている</li><li>湿度＝(水蒸気量÷飽和水蒸気量)×100 の式を用いている</li><li>答えを約74%としている</li></ul></div></div><div class="card" id="d33"><div class="qhead">問33　この記録では、ある時間帯に気温が急に下がり、風向が南寄りから北寄りに変わっている。通過したのは何前線か。また、通過したのはどの時間帯（何時〜何時の間）と考えられるか。</div><div class="tbl-cap">ある日の気象観測記録</div><table class="rtbl"><thead><tr><th>時刻</th><th>気温[℃]</th><th>気圧[hPa]</th><th>風向</th></tr></thead><tbody><tr><td>9時</td><td>22</td><td>1006</td><td>南</td></tr><tr><td>12時</td><td>25</td><td>1004</td><td>南南西</td></tr><tr><td>15時</td><td>26</td><td>1002</td><td>南西</td></tr><tr><td>18時</td><td>18</td><td>1005</td><td>北西</td></tr><tr><td>21時</td><td>16</td><td>1007</td><td>北</td></tr></tbody></table><div class="model"><b>模範解答</b>　気温が急降下し、風向が南西から北西へと大きく変わっているので、寒冷前線が通過した。変化が起きているのは15時と18時の間なので、通過したのは15時〜18時の間。</div><div class="rubric"><b>採点ポイント</b><ul><li>寒冷前線と答えている</li><li>気温の急降下・風向が南寄りから北寄りへ変化した点を根拠にしている</li><li>通過時間帯を15時〜18時の間としている</li></ul></div></div><div class="card" id="d34"><div class="qhead">問34　このグラフで気圧が最も低くなったのは何時か。また、その頃の天気はどのようであったと考えられるか、理由とともに答えよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">290</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">581</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">871</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">1162</text>
+<polyline points="52.0,56.0 129.6,56.8 207.2,58.0 284.8,58.4 362.4,57.6 440.0,56.4" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">12時</text>
+<circle cx="129.6" cy="56.8" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">15時</text>
+<circle cx="207.2" cy="58.0" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">18時</text>
+<circle cx="284.8" cy="58.4" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">21時</text>
+<circle cx="362.4" cy="57.6" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">0時</text>
+<circle cx="440.0" cy="56.4" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">3時</text>
+<text x="52" y="16" font-size="11" fill="#666">（hPa）</text>
+</svg><div class="model"><b>模範解答</b>　気圧が最も低いのは21時（998hPa）。気圧が下がって最も低くなる頃は低気圧の中心が近づいている時で、上昇気流により雲が発達するため、雨などの悪い天気であったと考えられる。</div><div class="rubric"><b>採点ポイント</b><ul><li>最低気圧の時刻を21時としている</li><li>低気圧（気圧が低い）と天気の悪化（雨・くもり）を結びつけている</li><li>上昇気流・雲の発達など理由に触れている</li></ul></div></div><div class="card" id="d35"><div class="qhead">問35　30℃で1m³あたり30.4gの水蒸気をふくんだ（飽和した）空気を10℃まで冷やした。このとき、空気1m³あたり何gの水滴ができるか。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">9</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">17</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">26</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">35</text>
+<rect x="76.0" y="185.4" width="78.0" height="58.6" fill="#5b8db8"/>
+<text x="115.0" y="181.4" font-size="10" fill="#333" text-anchor="middle">9.4</text>
+<text x="115.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">10℃</text>
+<rect x="206.0" y="136.1" width="78.0" height="107.9" fill="#5b8db8"/>
+<text x="245.0" y="132.1" font-size="10" fill="#333" text-anchor="middle">17.3</text>
+<text x="245.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">20℃</text>
+<rect x="336.0" y="54.4" width="78.0" height="189.6" fill="#5b8db8"/>
+<text x="375.0" y="50.4" font-size="10" fill="#333" text-anchor="middle">30.4</text>
+<text x="375.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">30℃</text>
+<text x="50" y="16" font-size="11" fill="#666">（g/m³）</text>
+</svg><div class="model"><b>模範解答</b>　10℃の飽和水蒸気量は9.4g/m³なので、これを超えた分が水滴になる。30.4－9.4＝21.0g。よって1m³あたり21.0gの水滴ができる。</div><div class="rubric"><b>採点ポイント</b><ul><li>冷やした後の温度10℃の飽和水蒸気量9.4g/m³を読み取っている</li><li>(はじめの水蒸気量)－(冷却後の飽和水蒸気量)で求めている</li><li>答えを21.0gとしている</li></ul></div></div><div class="card" id="d36"><div class="qhead">問36　この日の気温と湿度の変化には、どのような関係が見られるか。またそこから、この日は晴れとくもり・雨のどちらであったと考えられるか、理由とともに答えよ。</div><div class="tbl-cap">ある晴れた日の気温と湿度の記録</div><table class="rtbl"><thead><tr><th>時刻</th><th>気温[℃]</th><th>湿度[%]</th></tr></thead><tbody><tr><td>6時</td><td>18</td><td>82</td></tr><tr><td>9時</td><td>22</td><td>68</td></tr><tr><td>12時</td><td>27</td><td>52</td></tr><tr><td>15時</td><td>28</td><td>48</td></tr><tr><td>18時</td><td>23</td><td>65</td></tr><tr><td>21時</td><td>20</td><td>78</td></tr></tbody></table><div class="model"><b>模範解答</b>　気温が高くなると湿度は低くなり、気温が低いと湿度は高くなる（気温と湿度が逆に変化している）。日中の気温が最も高い時刻に湿度が最も低くなっており、これは晴れの日の特徴である。よってこの日は晴れであったと考えられる。</div><div class="rubric"><b>採点ポイント</b><ul><li>気温と湿度が逆（反対）に変化していることを読み取っている</li><li>気温最高時に湿度が最低になっている点を指摘している</li><li>晴れと判断し、その理由づけができている</li></ul></div></div><div class="card" id="d37"><div class="qhead">問37　室温24℃の部屋で金属コップの水を冷やすと、表の水温でコップの表面がくもり始めた。この部屋の空気の露点は何℃か。また、そう判断できる理由を書け。</div><div class="tbl-cap">金属コップの水を冷やす実験</div><table class="rtbl"><thead><tr><th>水温[℃]</th><th>コップの表面のようす</th></tr></thead><tbody><tr><td>24</td><td>変化なし</td></tr><tr><td>20</td><td>変化なし</td></tr><tr><td>16</td><td>変化なし</td></tr><tr><td>14</td><td>くもり始めた</td></tr><tr><td>12</td><td>くもっている</td></tr></tbody></table><div class="model"><b>模範解答</b>　露点は14℃。コップの表面がくもり始めた（水滴がつき始めた）温度が、空気中の水蒸気が凝結を始める温度＝露点だから。表面付近の空気が14℃まで冷やされて飽和したことを示している。</div><div class="rubric"><b>採点ポイント</b><ul><li>露点を14℃としている</li><li>表面がくもり始めた（水滴ができ始めた）温度＝露点という理由を述べている</li><li>水蒸気が凝結し始める・飽和に達したことに触れている</li></ul></div></div><div class="card" id="d38"><div class="qhead">問38　表を見て、夏に太平洋高気圧として発達し、日本に蒸し暑い晴天をもたらす気団はどれか。またその気団の性質（気温・湿り気）を答えよ。</div><div class="tbl-cap">日本付近の気団</div><table class="rtbl"><thead><tr><th>気団</th><th>性質</th><th>おもに影響する季節</th></tr></thead><tbody><tr><td>シベリア気団</td><td>冷たく乾燥</td><td>冬</td></tr><tr><td>オホーツク海気団</td><td>冷たく湿潤</td><td>梅雨・初秋</td></tr><tr><td>小笠原気団</td><td>暖かく湿潤</td><td>夏</td></tr></tbody></table><div class="model"><b>模範解答</b>　小笠原気団。性質は「暖かく湿潤（暖かくしめっている）」。海上の南の暖かい海でできるため、暖かく水蒸気を多くふくむ。</div><div class="rubric"><b>採点ポイント</b><ul><li>小笠原気団と答えている</li><li>性質を「暖かく湿潤（暖かくしめっている）」としている</li></ul></div></div><div class="card" id="d39"><div class="qhead">問39　気温25℃、湿度60%の空気がある。この空気1m³中にふくまれている水蒸気量は何gか。グラフを使って求め、小数第1位まで答えよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">9</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">17</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">26</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">35</text>
+<polyline points="52.0,224.4 116.7,211.3 181.3,194.2 246.0,171.8 310.7,142.2 375.3,104.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="224.4" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="116.7" cy="211.3" r="3" fill="#c0392b"/>
+<text x="116.7" y="272.0" font-size="9" fill="#333" text-anchor="middle">5</text>
+<circle cx="181.3" cy="194.2" r="3" fill="#c0392b"/>
+<text x="181.3" y="272.0" font-size="9" fill="#333" text-anchor="middle">10</text>
+<circle cx="246.0" cy="171.8" r="3" fill="#c0392b"/>
+<text x="246.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">15</text>
+<circle cx="310.7" cy="142.2" r="3" fill="#c0392b"/>
+<text x="310.7" y="272.0" font-size="9" fill="#333" text-anchor="middle">20</text>
+<circle cx="375.3" cy="104.0" r="3" fill="#c0392b"/>
+<text x="375.3" y="272.0" font-size="9" fill="#333" text-anchor="middle">25</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">30</text>
+<text x="52" y="16" font-size="11" fill="#666">（g/m³）</text>
+</svg><div class="model"><b>模範解答</b>　25℃の飽和水蒸気量はグラフより23.1g/m³。水蒸気量＝飽和水蒸気量×湿度＝23.1×0.60＝13.86≒13.9g。よって約13.9g。</div><div class="rubric"><b>採点ポイント</b><ul><li>25℃の飽和水蒸気量23.1g/m³を読み取っている</li><li>水蒸気量＝飽和水蒸気量×(湿度÷100)で計算している</li><li>答えを約13.9gとしている</li></ul></div></div><div class="card" id="d40"><div class="qhead">問40　あるとき、地表から上空2000mまでの気温を測るとグラフのように変化していた。高さが100m上がるごとに気温は約何℃下がるか、グラフから求めよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">6</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">12</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">17</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">23</text>
+<polyline points="52.0,56.0 149.0,86.0 246.0,116.0 343.0,146.0 440.0,176.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="149.0" cy="86.0" r="3" fill="#c0392b"/>
+<text x="149.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">500</text>
+<circle cx="246.0" cy="116.0" r="3" fill="#c0392b"/>
+<text x="246.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">1000</text>
+<circle cx="343.0" cy="146.0" r="3" fill="#c0392b"/>
+<text x="343.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">1500</text>
+<circle cx="440.0" cy="176.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">2000</text>
+<text x="52" y="16" font-size="11" fill="#666">（℃）</text>
+</svg><div class="model"><b>模範解答</b>　地表20℃、2000mで8℃なので、2000mで20－8＝12℃下がっている。100mあたりでは12÷(2000÷100)＝12÷20＝0.6℃。よって100mにつき約0.6℃下がる。</div><div class="rubric"><b>採点ポイント</b><ul><li>地表20℃と2000mの8℃を読み取り、差12℃を求めている</li><li>高さ2000mを100mあたりに換算して割っている</li><li>答えを約0.6℃としている</li></ul></div></div><footer>地域教育工房</footer></body></html>

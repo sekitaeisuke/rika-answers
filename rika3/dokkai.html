@@ -1,0 +1,468 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><style>
+:root { --bg:#f7fdfb; --card:#fff; --ink:#22303a; --sub:#2f7d5f; --line:#cfe6df;
+        --brand:#2f8f7f; --ans:#c05a2b; --ansbg:#eef6f3; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#12181a; --card:#1b2427; --ink:#e2ede9; --sub:#7fc9b4; --line:#2b3a36;
+          --brand:#4fb59f; --ans:#e0925f; --ansbg:#182420; } }
+* { box-sizing:border-box; }
+body { font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP","Meiryo",sans-serif;
+       background:var(--bg); color:var(--ink); margin:0; padding:0 14px 60px; line-height:1.6;
+       -webkit-text-size-adjust:100%; }
+header { position:sticky; top:0; background:var(--bg); border-bottom:2px solid var(--line);
+         padding:10px 0; margin-bottom:8px; display:flex; gap:14px; align-items:center; font-size:14px; }
+header a { color:var(--brand); text-decoration:none; font-weight:bold; }
+h1 { font-size:20px; color:var(--sub); margin:14px 0 4px; }
+h2.unit { font-size:17px; color:var(--brand); margin:26px 0 8px; padding:8px 10px;
+          background:var(--ansbg); border-radius:8px; scroll-margin-top:60px; }
+.qa { display:flex; gap:8px; padding:7px 4px; border-bottom:1px dotted var(--line); font-size:15px; }
+.qno { color:var(--brand); font-weight:bold; min-width:2.2em; text-align:right; }
+.qtext { flex:1; }
+.ans { color:var(--ans); font-weight:bold; }
+.hint { color:var(--sub); font-size:12px; margin-left:6px; }
+.card { border:1.4px solid var(--line); border-radius:10px; padding:12px 14px; margin:14px 0; background:var(--card); }
+.tag { display:inline-block; background:var(--brand); color:#fff; font-size:12px; padding:2px 10px;
+       border-radius:12px; margin-bottom:6px; }
+.qhead { font-weight:bold; margin-bottom:4px; }
+.given { background:var(--ansbg); border-left:4px solid var(--brand); padding:6px 10px; margin:6px 0; font-size:13px; }
+.model { background:var(--ansbg); border-left:4px solid var(--ans); padding:8px 12px; margin-top:8px; border-radius:4px; }
+.answer { color:var(--ans); font-weight:bold; margin-top:6px; }
+.rubric { font-size:13px; color:var(--sub); margin-top:8px; }
+.rubric li { margin:3px 0; }
+.miss { font-size:13px; color:#c07a3a; margin-top:6px; }
+svg.fig { width:100%; max-width:460px; height:auto; display:block; margin:10px auto; background:#fffdf8; border-radius:6px; }
+table.rtbl { border-collapse:collapse; margin:10px auto; font-size:13px; }
+table.rtbl th, table.rtbl td { border:1px solid var(--line); padding:4px 10px; text-align:center; }
+table.rtbl th { background:var(--ansbg); }
+.tbl-cap { text-align:center; font-size:12px; color:var(--sub); margin-top:8px; }
+.toc a { display:block; padding:9px 12px; margin:6px 0; background:var(--card);
+         border:1px solid var(--line); border-radius:8px; color:var(--ink); text-decoration:none; }
+.toc .g { margin-top:22px; font-weight:bold; color:var(--sub); font-size:16px; }
+footer { color:var(--sub); font-size:12px; text-align:center; margin-top:30px; }
+</style><title>資料 解答</title></head><body><header><a href="../index.html">≡ 目次</a><span>中学3年 理科　解答</span></header><h1>資料・グラフ　模範解答・採点ポイント</h1><div class="card" id="d1"><div class="qhead">問1　塩化銅水溶液に一定の電流を流し続けたときの、電流を流した時間と陰極に付着した銅の質量の関係を表したグラフである。(1)時間と銅の質量にはどのような関係があるか答えよ。(2)このまま50分間流したとき付着する銅の質量を求めよ。(3)陰極で起こる変化を、イオンと電子の言葉を使って説明せよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">2</text>
+<polyline points="52.0,256.0 149.0,206.0 246.0,156.0 343.0,106.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="149.0" cy="206.0" r="3" fill="#c0392b"/>
+<text x="149.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">10</text>
+<circle cx="246.0" cy="156.0" r="3" fill="#c0392b"/>
+<text x="246.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">20</text>
+<circle cx="343.0" cy="106.0" r="3" fill="#c0392b"/>
+<text x="343.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">30</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">40</text>
+<text x="52" y="16" font-size="11" fill="#666">（g）</text>
+</svg><div class="model"><b>模範解答</b>　(1)比例の関係（時間が2倍・3倍になると質量も2倍・3倍になる）。(2)10分で0.4g増えるので50分では0.4×5=2.0g。(3)水溶液中の銅イオンCu²⁺が陰極で電子を2個受け取り、銅原子Cuになって付着する（Cu²⁺＋2e⁻→Cu）。</div><div class="rubric"><b>採点ポイント</b><ul><li>比例（正比例）の関係と読み取れている</li><li>2.0gと正しく計算できている</li><li>銅イオンが電子を受け取って銅になる、と説明できている</li></ul></div></div><div class="card" id="d2"><div class="qhead">問2　表はうすい塩酸にBTB液を加え、水酸化ナトリウム水溶液を少しずつ加えたときの色の変化である。(1)水溶液が中性になったのは何cm³加えたときか。(2)そのとき水溶液中に存在するイオンをすべてイオン式で答えよ。(3)8cm³加えたときの液性を答え、そのように判断した理由を書け。</div><div class="tbl-cap">うすい塩酸10cm³（BTB液入り）に水酸化ナトリウム水溶液を加えたときの色の変化</div><table class="rtbl"><thead><tr><th>加えたNaOH水溶液[cm³]</th><th>BTB液の色</th></tr></thead><tbody><tr><td>0</td><td>黄色</td></tr><tr><td>2</td><td>黄色</td></tr><tr><td>4</td><td>黄色</td></tr><tr><td>6</td><td>緑色</td></tr><tr><td>8</td><td>青色</td></tr><tr><td>10</td><td>青色</td></tr></tbody></table><div class="model"><b>模範解答</b>　(1)6cm³（緑色＝中性）。(2)ナトリウムイオンNa⁺と塩化物イオンCl⁻。(H⁺とOH⁻は結びついて水になり残らない)。(3)アルカリ性。BTB液が青色になっており、加えた水酸化ナトリウムが余ってOH⁻が存在するため。</div><div class="rubric"><b>採点ポイント</b><ul><li>中性＝6cm³（緑色）と答えている</li><li>Na⁺とCl⁻の2つを挙げている</li><li>青色→アルカリ性と液性を正しく判断している</li></ul></div></div><div class="card" id="d3"><div class="qhead">問3　うすい塩酸に水酸化ナトリウム水溶液を加えていったときの、水溶液中の水素イオンの数の変化を表したグラフである。(1)水素イオンが0になったのは何cm³加えたときか。(2)水素イオンが減っていく理由をイオンの言葉で説明せよ。(3)6cm³より多く加えても水素イオンが0のままである理由を書け。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">9</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">17</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">26</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">34</text>
+<polyline points="52.0,56.0 149.0,122.7 246.0,189.3 343.0,256.0 440.0,256.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="149.0" cy="122.7" r="3" fill="#c0392b"/>
+<text x="149.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">2</text>
+<circle cx="246.0" cy="189.3" r="3" fill="#c0392b"/>
+<text x="246.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">4</text>
+<circle cx="343.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="343.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">6</text>
+<circle cx="440.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">8</text>
+<text x="52" y="16" font-size="11" fill="#666">（個(相対値)）</text>
+</svg><div class="model"><b>模範解答</b>　(1)6cm³。(2)加えた水酸化ナトリウムの水酸化物イオンOH⁻が、塩酸の水素イオンH⁺と結びついて水になるため（H⁺＋OH⁻→H₂O）。(3)6cm³で塩酸のH⁺はすべて水になり無くなっており、それ以降はH⁺がないため0のまま。加えたOH⁻が増えていく。</div><div class="rubric"><b>採点ポイント</b><ul><li>6cm³と読み取れている</li><li>H⁺とOH⁻が結びついて水になる（中和）と説明できている</li><li>H⁺がすべて反応し尽くしたためと説明できている</li></ul></div></div><div class="card" id="d4"><div class="qhead">問4　5種類の水溶液に同じ電圧をかけ、流れた電流を測定した結果である。(1)電流が流れた水溶液に共通して溶けている物質を何というか。(2)電流が流れなかった砂糖・エタノールのような物質を何というか。(3)電流が流れるかどうかは、水溶液中の何の有無で決まるか答えよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">72</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">144</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">216</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">288</text>
+<rect x="65.6" y="92.3" width="46.8" height="151.7" fill="#5b8db8"/>
+<text x="89.0" y="88.3" font-size="10" fill="#333" text-anchor="middle">200</text>
+<text x="89.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">食塩水</text>
+<rect x="143.6" y="54.4" width="46.8" height="189.6" fill="#5b8db8"/>
+<text x="167.0" y="50.4" font-size="10" fill="#333" text-anchor="middle">250</text>
+<text x="167.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">うすい塩酸</text>
+<rect x="221.6" y="244.0" width="46.8" height="0.0" fill="#5b8db8"/>
+<text x="245.0" y="240.0" font-size="10" fill="#333" text-anchor="middle">0</text>
+<text x="245.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">砂糖水</text>
+<rect x="299.6" y="244.0" width="46.8" height="0.0" fill="#5b8db8"/>
+<text x="323.0" y="240.0" font-size="10" fill="#333" text-anchor="middle">0</text>
+<text x="323.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">エタノール水溶液</text>
+<rect x="377.6" y="77.2" width="46.8" height="166.8" fill="#5b8db8"/>
+<text x="401.0" y="73.2" font-size="10" fill="#333" text-anchor="middle">220</text>
+<text x="401.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">水酸化ナトリウム水溶液</text>
+<text x="50" y="16" font-size="11" fill="#666">（mA）</text>
+</svg><div class="model"><b>模範解答</b>　(1)電解質。(2)非電解質。(3)水にとけて生じるイオン（の有無）。イオンが電流を運ぶため、イオンができる電解質の水溶液だけ電流が流れる。</div><div class="rubric"><b>採点ポイント</b><ul><li>電解質と答えている</li><li>非電解質と答えている</li><li>イオンの有無で決まると説明できている</li></ul></div></div><div class="card" id="d5"><div class="qhead">問5　3種類の金属片を、硫酸亜鉛水溶液・硫酸銅水溶液にそれぞれ入れたときの変化を表にまとめた。金属が付着したのは、金属がとけて別の金属イオンが金属になったことを示す。(1)マグネシウム・亜鉛・銅を、イオンになりやすい順に並べよ。(2)亜鉛を硫酸銅水溶液に入れたとき亜鉛がとける理由を、イオンのなりやすさから説明せよ。</div><div class="tbl-cap">金属片を各水溶液に入れたときの変化</div><table class="rtbl"><thead><tr><th>金属＼水溶液</th><th>硫酸亜鉛水溶液</th><th>硫酸銅水溶液</th></tr></thead><tbody><tr><td>マグネシウム</td><td>金属(亜鉛)が付着</td><td>金属(銅)が付着</td></tr><tr><td>亜鉛</td><td>変化なし</td><td>金属(銅)が付着</td></tr><tr><td>銅</td><td>変化なし</td><td>変化なし</td></tr></tbody></table><div class="model"><b>模範解答</b>　(1)マグネシウム＞亜鉛＞銅。(2)亜鉛は銅よりイオンになりやすいため、亜鉛が電子を放出して亜鉛イオンZn²⁺となってとけ出し、水溶液中の銅イオンCu²⁺が電子を受け取って銅として付着するから。</div><div class="rubric"><b>採点ポイント</b><ul><li>Mg＞Zn＞Cuの順に並べられている</li><li>付着＝反応ありからイオンのなりやすさを読み取れている</li><li>亜鉛が銅よりイオンになりやすいため、と説明できている</li></ul></div></div><div class="card" id="d6"><div class="qhead">問6　うすい硫酸に水酸化バリウム水溶液を少しずつ加えたときにできた白い沈殿（硫酸バリウム）の質量を表したグラフである。(1)沈殿がそれ以上増えなくなったのは何cm³加えたときか。(2)増えなくなった理由を書け。(3)この白い沈殿は何という物質か、物質名を答えよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">1</text>
+<polyline points="52.0,256.0 129.6,189.3 207.2,122.7 284.8,56.0 362.4,56.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="189.3" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">2</text>
+<circle cx="207.2" cy="122.7" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">4</text>
+<circle cx="284.8" cy="56.0" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">6</text>
+<circle cx="362.4" cy="56.0" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">8</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">10</text>
+<text x="52" y="16" font-size="11" fill="#666">（g）</text>
+</svg><div class="model"><b>模範解答</b>　(1)6cm³。(2)6cm³で硫酸がすべて反応してしまい、それ以上加えても沈殿をつくる相手（硫酸イオン）が残っていないため。(3)硫酸バリウム。</div><div class="rubric"><b>採点ポイント</b><ul><li>6cm³と読み取れている</li><li>硫酸（硫酸イオン）が反応し尽くしたためと説明できている</li><li>硫酸バリウムと答えている</li></ul></div></div><div class="card" id="d7"><div class="qhead">問7　水に少量の水酸化ナトリウムを加えて電気分解し、各電極に集まった気体の体積を測定した結果である。(1)陰極と陽極に集まった気体の体積比を最も簡単な整数比で答えよ。(2)陰極・陽極に発生した気体はそれぞれ何か。(3)この体積比になる理由を、水の分解の化学反応式をもとに説明せよ。</div><div class="tbl-cap">水の電気分解で各電極に集まった気体の体積</div><table class="rtbl"><thead><tr><th>時間[分]</th><th>陰極の気体[cm³]</th><th>陽極の気体[cm³]</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td></tr><tr><td>2</td><td>4</td><td>2</td></tr><tr><td>4</td><td>8</td><td>4</td></tr><tr><td>6</td><td>12</td><td>6</td></tr></tbody></table><div class="model"><b>模範解答</b>　(1)陰極：陽極＝2：1。(2)陰極＝水素、陽極＝酸素。(3)化学反応式2H₂O→2H₂＋O₂より、水素分子と酸素分子は2：1の個数（体積）でできるため。</div><div class="rubric"><b>採点ポイント</b><ul><li>2：1と答えている</li><li>陰極＝水素・陽極＝酸素と答えている</li><li>反応式(2H₂O→2H₂+O₂)の係数比から2:1を説明できている</li></ul></div></div><div class="card" id="d8"><div class="qhead">問8　電解質水溶液にいろいろな金属の組み合わせを電極として入れ、電圧を測定した結果である。(1)電圧が0Vになった組み合わせに共通することを書け。(2)この結果から、電池の電圧を大きくするには2種類の金属をどのように選べばよいか説明せよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">2</text>
+<rect x="69.5" y="113.7" width="58.5" height="130.3" fill="#5b8db8"/>
+<text x="98.8" y="109.7" font-size="10" fill="#333" text-anchor="middle">1.1</text>
+<text x="98.8" y="260.0" font-size="10" fill="#333" text-anchor="middle">亜鉛と銅</text>
+<rect x="167.0" y="54.4" width="58.5" height="189.6" fill="#5b8db8"/>
+<text x="196.2" y="50.4" font-size="10" fill="#333" text-anchor="middle">1.6</text>
+<text x="196.2" y="260.0" font-size="10" fill="#333" text-anchor="middle">マグネシウムと銅</text>
+<rect x="264.5" y="244.0" width="58.5" height="0.0" fill="#5b8db8"/>
+<text x="293.8" y="240.0" font-size="10" fill="#333" text-anchor="middle">0</text>
+<text x="293.8" y="260.0" font-size="10" fill="#333" text-anchor="middle">銅と銅</text>
+<rect x="362.0" y="244.0" width="58.5" height="0.0" fill="#5b8db8"/>
+<text x="391.2" y="240.0" font-size="10" fill="#333" text-anchor="middle">0</text>
+<text x="391.2" y="260.0" font-size="10" fill="#333" text-anchor="middle">亜鉛と亜鉛</text>
+<text x="50" y="16" font-size="11" fill="#666">（V）</text>
+</svg><div class="model"><b>模範解答</b>　(1)同じ種類の金属どうしを組み合わせている（2種類の金属のイオンへのなりやすさに差がない）。(2)イオンへのなりやすさ（イオン化傾向）の差が大きい2種類の金属を組み合わせるほど電圧が大きくなる。</div><div class="rubric"><b>採点ポイント</b><ul><li>0Vは同じ金属どうし（差がない）と気づいている</li><li>イオンのなりやすさの差が大きいほど電圧が大きい、と説明できている</li></ul></div></div><div class="card" id="d9"><div class="qhead">問9　塩化銅水溶液に炭素電極を入れて電流を流したところ、一方の電極には赤色の物質が付着し、もう一方の電極からは黄緑色で刺激臭のある気体が発生した。(1)赤色の物質が付着したのは陰極・陽極のどちらか、また物質名を答えよ。(2)刺激臭のある気体は何か。(3)陰極・陽極で起こる変化をそれぞれ電子e⁻を使った式で表し、全体の変化を化学反応式で書け。</div><div class="model"><b>模範解答</b>　(1)陰極、銅。(2)塩素。(3)陰極：Cu²⁺＋2e⁻→Cu、陽極：2Cl⁻→Cl₂＋2e⁻。全体：CuCl₂→Cu＋Cl₂。</div><div class="rubric"><b>採点ポイント</b><ul><li>陰極・銅、刺激臭の気体＝塩素と答えている</li><li>陰極Cu²⁺+2e⁻→Cu、陽極2Cl⁻→Cl₂+2e⁻が書けている</li><li>全体の化学反応式CuCl₂→Cu+Cl₂が書けている</li></ul></div></div><div class="card" id="d10"><div class="qhead">問10　同じうすい塩酸をそれぞれ用意し、加えるマグネシウムの質量を変えて発生した水素の体積を調べた結果である。(1)発生する水素の体積が増えなくなったのは、マグネシウムを何g加えたとき以降か。(2)体積が増えなくなった理由を書け。(3)この塩酸と過不足なく反応するマグネシウムの質量を答えよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">29</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">57</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">86</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">115</text>
+<polyline points="52.0,256.0 149.0,156.0 246.0,56.0 343.0,56.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="149.0" cy="156.0" r="3" fill="#c0392b"/>
+<text x="149.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.05</text>
+<circle cx="246.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="246.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.10</text>
+<circle cx="343.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="343.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.15</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.20</text>
+<text x="52" y="16" font-size="11" fill="#666">（cm³）</text>
+</svg><div class="model"><b>模範解答</b>　(1)0.10g以降。(2)0.10gで塩酸がすべて反応し、それ以上マグネシウムを加えても反応する塩酸が残っていない（マグネシウムが余る）ため。(3)0.10g。</div><div class="rubric"><b>採点ポイント</b><ul><li>0.10g以降と読み取れている</li><li>塩酸が反応し尽くした（マグネシウムが余る）ためと説明できている</li><li>過不足なく反応する量＝0.10gと答えている</li></ul></div></div><div class="card" id="d11"><div class="qhead">問11　丸い種子（顕性）としわのある種子をかけ合わせてできた子（F1）をすべて自家受粉させたところ、孫（F2）は上のグラフのようになった。丸：しわの数を最も簡単な整数比で表し、この結果から成り立つといえる遺伝の法則の名前を答えよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">1574</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">3148</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">4721</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">6295</text>
+<rect x="89.0" y="54.4" width="117.0" height="189.6" fill="#5b8db8"/>
+<text x="147.5" y="50.4" font-size="10" fill="#333" text-anchor="middle">5474</text>
+<text x="147.5" y="260.0" font-size="10" fill="#333" text-anchor="middle">丸</text>
+<rect x="284.0" y="179.9" width="117.0" height="64.1" fill="#5b8db8"/>
+<text x="342.5" y="175.9" font-size="10" fill="#333" text-anchor="middle">1850</text>
+<text x="342.5" y="260.0" font-size="10" fill="#333" text-anchor="middle">しわ</text>
+<text x="50" y="16" font-size="11" fill="#666">（個）</text>
+</svg><div class="model"><b>模範解答</b>　5474：1850 ≒ 3：1。顕性形質と潜性形質が約3：1に分離することから、分離の法則（メンデルの分離の法則）が成り立つといえる。</div><div class="rubric"><b>採点ポイント</b><ul><li>丸：しわ＝約3：1と答えている</li><li>分離の法則（メンデルの法則）と答えている</li><li>顕性形質と潜性形質が分離することに触れている</li></ul></div></div><div class="card" id="d12"><div class="qhead">問12　タマネギの根の先端からの距離と、そこにある細胞の平均の長さを調べて表にした。根が最もよく伸びるのは先端からおよそ何mmの範囲か、また根が伸びるしくみを『細胞分裂』『大きく』の語を使って説明せよ。</div><div class="tbl-cap">根の先端からの距離と細胞の平均の長さ</div><table class="rtbl"><thead><tr><th>先端からの距離[mm]</th><th>細胞の長さ[μm]</th></tr></thead><tbody><tr><td>0.5</td><td>15</td></tr><tr><td>1.5</td><td>30</td></tr><tr><td>2.5</td><td>90</td></tr><tr><td>3.5</td><td>180</td></tr><tr><td>4.5</td><td>200</td></tr></tbody></table><div class="model"><b>模範解答</b>　細胞が急に長くなる先端から約2〜4mmの範囲で最もよく伸びる。先端付近で細胞分裂によって細胞の数がふえ、そのふえた細胞がこの範囲で大きく（長く）なることで根が伸びる。</div><div class="rubric"><b>採点ポイント</b><ul><li>先端から約2〜4mm（細胞が長くなる部分）と答えている</li><li>先端付近の細胞分裂で細胞数がふえることに触れている</li><li>ふえた細胞が大きくなって伸びることに触れている</li></ul></div></div><div class="card" id="d13"><div class="qhead">問13　丸・黄の種子としわ・緑の種子を親としてできたF2を数えると表のようになった。4つの組み合わせの数を最も簡単な整数比で表し、その比になる理由を説明せよ。</div><div class="tbl-cap">エンドウの2形質の孫（F2）の数</div><table class="rtbl"><thead><tr><th>形質の組み合わせ</th><th>個体数[個]</th></tr></thead><tbody><tr><td>丸・黄</td><td>315</td></tr><tr><td>丸・緑</td><td>108</td></tr><tr><td>しわ・黄</td><td>101</td></tr><tr><td>しわ・緑</td><td>32</td></tr></tbody></table><div class="model"><b>模範解答</b>　315：108：101：32 ≒ 9：3：3：1。種子の形（丸・しわ）と子葉の色（黄・緑）はそれぞれ独立に3：1に分離し、たがいに影響せず組み合わさる（独立の法則）ため、(3:1)×(3:1)＝9:3:3:1になる。</div><div class="rubric"><b>採点ポイント</b><ul><li>約9：3：3：1と答えている</li><li>2つの形質が独立に分離する（独立の法則）ことに触れている</li><li>3:1と3:1の組み合わせで9:3:3:1になる説明ができている</li></ul></div></div><div class="card" id="d14"><div class="qhead">問14　タマネギの根の先端の細胞200個を観察し、体細胞分裂の各時期の細胞数を数えて円グラフにした。間期の細胞が最も多い理由を、細胞分裂の1回の周期にかかる時間と関連づけて説明せよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<path d="M150,150 L150.0,40.0 A110,110 0 1 1 74.7,69.8 Z" fill="#5b8db8" stroke="#fff"/>
+<rect x="300" y="29" width="14" height="14" fill="#5b8db8"/>
+<text x="320" y="40" font-size="12" fill="#333">間期 88%</text>
+<path d="M150,150 L74.7,69.8 A110,110 0 0 1 109.5,47.7 Z" fill="#c0873f" stroke="#fff"/>
+<rect x="300" y="55" width="14" height="14" fill="#c0873f"/>
+<text x="320" y="66" font-size="12" fill="#333">前期 6%</text>
+<path d="M150,150 L109.5,47.7 A110,110 0 0 1 122.6,43.5 Z" fill="#6fa96f" stroke="#fff"/>
+<rect x="300" y="81" width="14" height="14" fill="#6fa96f"/>
+<text x="320" y="92" font-size="12" fill="#333">中期 2%</text>
+<path d="M150,150 L122.6,43.5 A110,110 0 0 1 132.8,41.4 Z" fill="#b56b6b" stroke="#fff"/>
+<rect x="300" y="107" width="14" height="14" fill="#b56b6b"/>
+<text x="320" y="118" font-size="12" fill="#333">後期 2%</text>
+<path d="M150,150 L132.8,41.4 A110,110 0 0 1 150.0,40.0 Z" fill="#8f7fb5" stroke="#fff"/>
+<rect x="300" y="133" width="14" height="14" fill="#8f7fb5"/>
+<text x="320" y="144" font-size="12" fill="#333">終期 2%</text>
+</svg><div class="model"><b>模範解答</b>　各時期の細胞数は、その時期に細胞がとどまっている時間の長さに比例する。間期の細胞が最も多いのは、分裂の1周期の中で間期（染色体の複製や成長を行う時期）にかかる時間が最も長いからである。</div><div class="rubric"><b>採点ポイント</b><ul><li>細胞数がその時期にかかる時間に比例することに触れている</li><li>間期にかかる時間が最も長いからと答えている</li><li>間期に染色体(DNA)の複製・分裂の準備を行うことに触れていれば加点</li></ul></div></div><div class="card" id="d15"><div class="qhead">問15　表から、生殖細胞（卵・精子など）の染色体数は体細胞の染色体数に対してどのような関係にあるか答え、この生殖細胞ができる細胞分裂の名前と、受精後に染色体数がどうなるかを説明せよ。</div><div class="tbl-cap">いろいろな生物の染色体の数</div><table class="rtbl"><thead><tr><th>生物</th><th>体細胞の染色体数[本]</th><th>生殖細胞の染色体数[本]</th></tr></thead><tbody><tr><td>ヒト</td><td>46</td><td>23</td></tr><tr><td>エンドウ</td><td>14</td><td>7</td></tr><tr><td>タマネギ</td><td>16</td><td>8</td></tr><tr><td>ショウジョウバエ</td><td>8</td><td>4</td></tr></tbody></table><div class="model"><b>模範解答</b>　生殖細胞の染色体数は体細胞の半分になっている。生殖細胞は減数分裂によってつくられる。受精で卵と精子の染色体が合わさると、染色体数はもとの体細胞と同じ数にもどる。</div><div class="rubric"><b>採点ポイント</b><ul><li>生殖細胞は体細胞の半分と答えている</li><li>減数分裂と答えている</li><li>受精でもとの数（体細胞と同じ）に戻ることに触れている</li></ul></div></div><div class="card" id="d16"><div class="qhead">問16　根の先端から等間隔（2mm）に印をつけ、2日後に各区間の長さを測って表にした。根はどの部分がよく成長するといえるか、表の数値を根拠に説明せよ。</div><div class="tbl-cap">根に等間隔（2mm）につけた印の2日後の長さ</div><table class="rtbl"><thead><tr><th>区間（先端側から）</th><th>つけた時[mm]</th><th>2日後[mm]</th></tr></thead><tbody><tr><td>①先端に最も近い</td><td>2.0</td><td>8.0</td></tr><tr><td>②</td><td>2.0</td><td>5.0</td></tr><tr><td>③</td><td>2.0</td><td>2.3</td></tr><tr><td>④根もと側</td><td>2.0</td><td>2.1</td></tr></tbody></table><div class="model"><b>模範解答</b>　先端に近い区間①②ほど大きく長くなり（①は2.0→8.0mm、②は2.0→5.0mm）、根もと側の③④はほとんど変わらない。よって根は先端に近い部分がよく成長するといえる。</div><div class="rubric"><b>採点ポイント</b><ul><li>先端に近い部分がよく成長すると答えている</li><li>①②が大きく伸び③④はほぼ変化なしと数値を根拠に述べている</li><li>根もと側はほとんど伸びないことに触れている</li></ul></div></div><div class="card" id="d17"><div class="qhead">問17　背の高いエンドウ（顕性）と低いエンドウをかけ合わせた子（F1）はすべて背が高くなった。そのF1を自家受粉させた孫（F2）は上のグラフのようになった。F2で背の低い個体が現れた割合を分数で答え、F1で消えた『低い』形質がF2で再び現れた理由を説明せよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">226</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">453</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">679</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">905</text>
+<rect x="89.0" y="54.4" width="117.0" height="189.6" fill="#5b8db8"/>
+<text x="147.5" y="50.4" font-size="10" fill="#333" text-anchor="middle">787</text>
+<text x="147.5" y="260.0" font-size="10" fill="#333" text-anchor="middle">高い</text>
+<rect x="284.0" y="177.3" width="117.0" height="66.7" fill="#5b8db8"/>
+<text x="342.5" y="173.3" font-size="10" fill="#333" text-anchor="middle">277</text>
+<text x="342.5" y="260.0" font-size="10" fill="#333" text-anchor="middle">低い</text>
+<text x="50" y="16" font-size="11" fill="#666">（個）</text>
+</svg><div class="model"><b>模範解答</b>　低い個体は277／(787＋277)＝277／1064で約1/4。F1は顕性遺伝子と潜性遺伝子を1つずつ持ち（Aa）、潜性形質は現れないが遺伝子は残っている。F1どうしの受粉で潜性遺伝子だけを2つ持つ個体（aa）が約1/4の割合で生じるため、低い形質が再び現れる。</div><div class="rubric"><b>採点ポイント</b><ul><li>低い個体は約1/4と答えている</li><li>F1（Aa）が潜性遺伝子を隠し持つことに触れている</li><li>aaの個体が約1/4生じて潜性形質が現れると説明している</li></ul></div></div><div class="card" id="d18"><div class="qhead">問18　カエルの受精卵は分裂（卵割）をくり返す。表から分裂の回数と細胞の数の関係を式または言葉で表し、卵割が進むときの胚全体の大きさと1つ1つの細胞の大きさの変化について述べよ。</div><div class="tbl-cap">受精卵の分裂（卵割）の回数と細胞の数</div><table class="rtbl"><thead><tr><th>分裂の回数</th><th>細胞の数[個]</th></tr></thead><tbody><tr><td>0</td><td>1</td></tr><tr><td>1</td><td>2</td></tr><tr><td>2</td><td>4</td></tr><tr><td>3</td><td>8</td></tr><tr><td>4</td><td>16</td></tr></tbody></table><div class="model"><b>模範解答</b>　分裂のたびに細胞の数は2倍になり、n回でおよそ2のn乗個（4回で16個）になる。卵割の間は胚全体の大きさはほとんど変わらず、分裂のたびに1つ1つの細胞は小さくなっていく。</div><div class="rubric"><b>採点ポイント</b><ul><li>分裂ごとに2倍（2のn乗）になると答えている</li><li>胚全体の大きさはほぼ変わらないことに触れている</li><li>1つ1つの細胞は小さくなることに触れている</li></ul></div></div><div class="card" id="d19"><div class="qhead">問19　丸い種子（顕性）をつくる個体X・Yが、遺伝子の組み合わせでAA（純系）かAaのどちらか分からない。それぞれをしわの種子（aa）とかけ合わせた結果が表である。X・Yの遺伝子の組み合わせをそれぞれ答え、そう判断した理由を述べよ。</div><div class="tbl-cap">丸い種子の個体をしわの種子（潜性aa）とかけ合わせた結果</div><table class="rtbl"><thead><tr><th>丸い個体</th><th>子の丸[個]</th><th>子のしわ[個]</th></tr></thead><tbody><tr><td>X</td><td>100</td><td>0</td></tr><tr><td>Y</td><td>52</td><td>48</td></tr></tbody></table><div class="model"><b>模範解答</b>　Xは子がすべて丸なのでAA（純系）。Yは子が丸：しわ＝約1：1（52：48）に分かれるのでAa。Aaとaaをかけ合わせるとAaとaaが1：1ででき、しわ（aa）が半分現れるからである。</div><div class="rubric"><b>採点ポイント</b><ul><li>X＝AA（純系）と答えている</li><li>Y＝Aaと答えている</li><li>Yで丸:しわ≒1:1になる理由（Aa×aa）を述べている</li></ul></div></div><div class="card" id="d20"><div class="qhead">問20　ある動物の体長を2週間ごとに測ってグラフにした（横軸は週）。体長が最も速く増加している（成長が最も盛んな）のは何週から何週の間か、グラフの傾きを根拠に答えよ。また成長全体のようすを言葉で説明せよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">8</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">16</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">24</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">32</text>
+<polyline points="52.0,248.9 129.6,234.6 207.2,148.9 284.8,98.9 362.4,70.3 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="248.9" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="234.6" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">2</text>
+<circle cx="207.2" cy="148.9" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">4</text>
+<circle cx="284.8" cy="98.9" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">6</text>
+<circle cx="362.4" cy="70.3" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">8</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">10</text>
+<text x="52" y="16" font-size="11" fill="#666">（cm）</text>
+</svg><div class="model"><b>模範解答</b>　2〜4週の間（3→15cmで、2週間あたりの増加＝グラフの傾きが最も大きい）。成長のようすは、はじめはゆっくりで、2〜4週で急に速くなり、その後はしだいにゆるやかになってあまり増えなくなる（S字型の成長曲線）。</div><div class="rubric"><b>採点ポイント</b><ul><li>2〜4週（傾きが最大の区間）と答えている</li><li>グラフの傾き＝単位時間あたりの増加を根拠にしている</li><li>初めゆっくり→中間で急→後半ゆるやか（S字型）と説明している</li></ul></div></div><div class="card" id="d21"><div class="qhead">問21　斜面を下る台車を記録タイマーで測定し、0.1秒ごとの移動距離をまとめた。各区間の移動距離の変化から、この運動の特徴を説明し、各区間の平均の速さを求めよ。</div><div class="tbl-cap">斜面を下る台車（1/60秒打点タイマー・0.1秒ごとの移動距離）</div><table class="rtbl"><thead><tr><th>区間</th><th>移動距離[cm]</th></tr></thead><tbody><tr><td>1</td><td>2.0</td></tr><tr><td>2</td><td>4.0</td></tr><tr><td>3</td><td>6.0</td></tr><tr><td>4</td><td>8.0</td></tr><tr><td>5</td><td>10.0</td></tr></tbody></table><div class="model"><b>模範解答</b>　移動距離が2.0cmずつ一定の割合で増えているので、速さが一定の割合で大きくなる等加速度運動である。各区間の平均の速さは距離÷0.1秒で、順に20cm/s、40cm/s、60cm/s、80cm/s、100cm/s。速さも0.1秒ごとに20cm/sずつ増えている。</div><div class="rubric"><b>採点ポイント</b><ul><li>移動距離が一定割合(2.0cm)ずつ増えていると読み取っている</li><li>速さが一定の割合で増える等加速度運動と判断している</li><li>平均の速さ=距離÷0.1秒で20〜100cm/sと正しく計算している</li></ul></div></div><div class="card" id="d22"><div class="qhead">問22　グラフは、ある物体の時間と移動距離の関係を表している。この物体の運動の名前を答え、速さを求めよ。またグラフが原点を通る直線になる理由を説明せよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">22</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">43</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">65</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">86</text>
+<polyline points="52.0,256.0 129.6,216.0 207.2,176.0 284.8,136.0 362.4,96.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="216.0" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">1</text>
+<circle cx="207.2" cy="176.0" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">2</text>
+<circle cx="284.8" cy="136.0" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">3</text>
+<circle cx="362.4" cy="96.0" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">4</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">5</text>
+<text x="52" y="16" font-size="11" fill="#666">（cm）</text>
+</svg><div class="model"><b>模範解答</b>　移動距離が時間に比例し、1秒あたり15cmずつ一定で増えているので等速直線運動である。速さ=75cm÷5s=15cm/s。速さが一定なので、経過時間と移動距離が比例し、グラフは原点を通る直線になる。</div><div class="rubric"><b>採点ポイント</b><ul><li>等速直線運動と答えている</li><li>速さ=移動距離÷時間=15cm/sと求めている</li><li>速さ一定→距離が時間に比例するため原点を通る直線になると説明している</li></ul></div></div><div class="card" id="d23"><div class="qhead">問23　物体を静かに手放して自由落下させ、落下時間と落下距離を測定した。落下距離の増え方から運動の特徴を述べ、0.2秒から0.3秒の間の平均の速さを求めよ。</div><div class="tbl-cap">自由落下する物体の落下時間と落下距離</div><table class="rtbl"><thead><tr><th>時間[s]</th><th>落下距離[m]</th></tr></thead><tbody><tr><td>0</td><td>0</td></tr><tr><td>0.1</td><td>0.049</td></tr><tr><td>0.2</td><td>0.196</td></tr><tr><td>0.3</td><td>0.441</td></tr><tr><td>0.4</td><td>0.784</td></tr><tr><td>0.5</td><td>1.225</td></tr></tbody></table><div class="model"><b>模範解答</b>　時間が2倍、3倍…になると落下距離は約4倍、9倍…と時間の2乗に比例して増えており、速さがしだいに大きくなる等加速度運動である。0.2〜0.3秒の落下距離は0.441−0.196=0.245m、これを0.1秒で割るので平均の速さは2.45m/s。</div><div class="rubric"><b>採点ポイント</b><ul><li>落下距離が時間の2乗に比例して増える(速さが増す)等加速度運動と読み取っている</li><li>区間の距離0.245mを求めている</li><li>平均の速さ=0.245÷0.1=2.45m/sと計算している</li></ul></div></div><div class="card" id="d24"><div class="qhead">問24　自由落下する物体の時間と速さの関係をグラフにした。グラフの傾きが表す量を答え、その値を求めよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">3</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">4</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">6</text>
+<polyline points="52.0,256.0 129.6,216.0 207.2,176.0 284.8,136.0 362.4,96.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="216.0" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.1</text>
+<circle cx="207.2" cy="176.0" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.2</text>
+<circle cx="284.8" cy="136.0" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.3</text>
+<circle cx="362.4" cy="96.0" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.4</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0.5</text>
+<text x="52" y="16" font-size="11" fill="#666">（m/s）</text>
+</svg><div class="model"><b>模範解答</b>　速さが0.1秒ごとに0.98m/sずつ一定の割合で増えている。グラフの傾きは1秒あたりの速さの増加量、すなわち加速度を表す。傾き=4.90÷0.5=9.8なので、加速度は9.8m/s²（重力加速度）。</div><div class="rubric"><b>採点ポイント</b><ul><li>傾きが加速度(1秒あたりの速さの変化)を表すと答えている</li><li>速さが一定割合で増える(直線)と読み取っている</li><li>傾き=9.8m/s²と正しく求めている</li></ul></div></div><div class="card" id="d25"><div class="qhead">問25　表は、ふれ動く振り子の各位置での位置エネルギーと運動エネルギーを表している。この表から読み取れる、エネルギーについての法則を説明せよ。また最下点Cで運動エネルギーが最大になる理由を述べよ。</div><div class="tbl-cap">振り子の各位置での位置エネルギーと運動エネルギー</div><table class="rtbl"><thead><tr><th>位置</th><th>位置エネルギー[J]</th><th>運動エネルギー[J]</th></tr></thead><tbody><tr><td>A(最高点)</td><td>10</td><td>0</td></tr><tr><td>B</td><td>6</td><td>4</td></tr><tr><td>C(最下点)</td><td>0</td><td>10</td></tr><tr><td>D</td><td>6</td><td>4</td></tr><tr><td>E(最高点)</td><td>10</td><td>0</td></tr></tbody></table><div class="model"><b>模範解答</b>　どの位置でも位置エネルギーと運動エネルギーの和は10Jで一定であり、力学的エネルギーが保存されている（力学的エネルギー保存の法則）。最高点から最下点へ向かうほど高さが下がって位置エネルギーが減り、その分が運動エネルギーに移り変わるため、最も低いCで位置エネルギーが0、運動エネルギーが最大の10Jになる。</div><div class="rubric"><b>採点ポイント</b><ul><li>各位置で2つのエネルギーの和が10Jで一定と読み取っている</li><li>力学的エネルギー保存の法則にふれている</li><li>高さが下がると位置エネルギーが運動エネルギーに移るため最下点でKE最大と説明している</li></ul></div></div><div class="card" id="d26"><div class="qhead">問26　グラフは、ばねに加えた力（横軸[N]）とばねの伸び（縦軸[cm]）の関係を表している。伸びと力の関係を表す法則を答え、このばねを3.5cm伸ばすのに必要な力を求めよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">3</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">6</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">9</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">12</text>
+<polyline points="52.0,256.0 129.6,216.0 207.2,176.0 284.8,136.0 362.4,96.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="216.0" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">1</text>
+<circle cx="207.2" cy="176.0" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">2</text>
+<circle cx="284.8" cy="136.0" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">3</text>
+<circle cx="362.4" cy="96.0" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">4</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">5</text>
+<text x="52" y="16" font-size="11" fill="#666">（cm）</text>
+</svg><div class="model"><b>模範解答</b>　ばねの伸びは加えた力に比例している（フックの法則）。グラフより1Nで2cm伸びるので、伸び=2×力。伸びを3.5cmにするには力=3.5÷2=1.75N必要である。</div><div class="rubric"><b>採点ポイント</b><ul><li>伸びが力に比例する（フックの法則）と読み取っている</li><li>1Nあたり2cm伸びる比例関係を求めている</li><li>3.5cm伸ばす力=1.75Nと計算している</li></ul></div></div><div class="card" id="d27"><div class="qhead">問27　質量2kgの物体の速さと運動エネルギーを測定して表にした。速さと運動エネルギーの関係を説明し、速さが2倍・3倍になると運動エネルギーが何倍になるか答えよ。</div><div class="tbl-cap">質量2kgの物体の速さと運動エネルギー</div><table class="rtbl"><thead><tr><th>速さ[m/s]</th><th>運動エネルギー[J]</th></tr></thead><tbody><tr><td>0</td><td>0</td></tr><tr><td>1</td><td>1</td></tr><tr><td>2</td><td>4</td></tr><tr><td>3</td><td>9</td></tr><tr><td>4</td><td>16</td></tr><tr><td>5</td><td>25</td></tr></tbody></table><div class="model"><b>模範解答</b>　速さが1、2、3…と増えると運動エネルギーは1、4、9…と速さの2乗に比例して増えている。よって速さが2倍になると運動エネルギーは4倍、3倍になると9倍になる。</div><div class="rubric"><b>採点ポイント</b><ul><li>運動エネルギーが速さの2乗に比例すると読み取っている</li><li>速さ2倍→エネルギー4倍と答えている</li><li>速さ3倍→エネルギー9倍と答えている</li></ul></div></div><div class="card" id="d28"><div class="qhead">問28　質量1kgの物体を基準面から持ち上げたときの、高さ[m]と位置エネルギー[J]の関係をグラフにした。位置エネルギーと高さの関係を答え、高さ2.5mでの位置エネルギーを求めよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">14</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">28</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">42</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">56</text>
+<polyline points="52.0,256.0 129.6,216.0 207.2,176.0 284.8,136.0 362.4,96.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="216.0" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">1</text>
+<circle cx="207.2" cy="176.0" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">2</text>
+<circle cx="284.8" cy="136.0" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">3</text>
+<circle cx="362.4" cy="96.0" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">4</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">5</text>
+<text x="52" y="16" font-size="11" fill="#666">（J）</text>
+</svg><div class="model"><b>模範解答</b>　位置エネルギーは高さに比例している。グラフより高さ1mあたり9.8Jずつ増えるので、位置エネルギー=9.8×高さ。高さ2.5mでは9.8×2.5=24.5Jになる。</div><div class="rubric"><b>採点ポイント</b><ul><li>位置エネルギーが高さに比例すると読み取っている</li><li>高さ1mあたり9.8J増える関係を求めている</li><li>高さ2.5mで24.5Jと計算している</li></ul></div></div><div class="card" id="d29"><div class="qhead">問29　静止した台車が動き出してからの時間と速さを表にした。この運動での1秒あたりの速さの増え方（加速度）を求め、0秒から0.5秒までに進んだおよその距離を、速さの平均を使って求めよ。</div><div class="tbl-cap">静止から等加速度運動する台車の時間と速さ</div><table class="rtbl"><thead><tr><th>時間[s]</th><th>速さ[cm/s]</th></tr></thead><tbody><tr><td>0</td><td>0</td></tr><tr><td>0.1</td><td>20</td></tr><tr><td>0.2</td><td>40</td></tr><tr><td>0.3</td><td>60</td></tr><tr><td>0.4</td><td>80</td></tr><tr><td>0.5</td><td>100</td></tr></tbody></table><div class="model"><b>模範解答</b>　速さは0.1秒ごとに20cm/sずつ増えるので、1秒あたりでは200cm/s、すなわち加速度は200cm/s²。0〜0.5秒の平均の速さは(0+100)÷2=50cm/sなので、進んだ距離は50cm/s×0.5s=25cm。</div><div class="rubric"><b>採点ポイント</b><ul><li>速さが0.1秒ごとに20cm/s増えると読み取っている</li><li>加速度=200cm/s²(1秒あたり)を求めている</li><li>平均の速さ50cm/s×0.5s=25cmと距離を求めている</li></ul></div></div><div class="card" id="d30"><div class="qhead">問30　摩擦のない斜面を静かにすべり下る物体の、各点での運動エネルギーを表した。最高点Pでの位置エネルギーは10Jであった。Q点での位置エネルギーを求め、運動エネルギーが増えていく理由を力学的エネルギーの考え方で説明せよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">3</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">6</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">9</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">12</text>
+<rect x="76.0" y="244.0" width="78.0" height="0.0" fill="#5b8db8"/>
+<text x="115.0" y="240.0" font-size="10" fill="#333" text-anchor="middle">0</text>
+<text x="115.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">P(高さ0.5m)</text>
+<rect x="206.0" y="168.2" width="78.0" height="75.8" fill="#5b8db8"/>
+<text x="245.0" y="164.2" font-size="10" fill="#333" text-anchor="middle">4</text>
+<text x="245.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">Q(高さ0.3m)</text>
+<rect x="336.0" y="54.4" width="78.0" height="189.6" fill="#5b8db8"/>
+<text x="375.0" y="50.4" font-size="10" fill="#333" text-anchor="middle">10</text>
+<text x="375.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">R(高さ0m)</text>
+<text x="50" y="16" font-size="11" fill="#666">（J）</text>
+</svg><div class="model"><b>模範解答</b>　摩擦がないので力学的エネルギー（位置＋運動）は常に10Jで一定。Q点の運動エネルギーは4Jだから、位置エネルギーは10−4=6J。すべり下るほど高さが下がって位置エネルギーが減り、その分が運動エネルギーに移り変わるため、運動エネルギーはP→Rと増えていく。</div><div class="rubric"><b>採点ポイント</b><ul><li>力学的エネルギーが10Jで保存されると押さえている</li><li>Q点の位置エネルギー=10−4=6Jと求めている</li><li>位置エネルギーの減少分が運動エネルギーに移るため増えると説明している</li></ul></div></div><div class="card" id="d31"><div class="qhead">問31　この観測地点の北緯を求めよ。また、夏至の南中高度が春分・秋分より高くなる理由を、地軸の傾き(23.4°)に触れて説明せよ。</div><div class="tbl-cap">ある地点で観測した太陽の南中高度</div><table class="rtbl"><thead><tr><th>季節</th><th>南中高度[°]</th></tr></thead><tbody><tr><td>夏至</td><td>78.4</td></tr><tr><td>春分・秋分</td><td>55.0</td></tr><tr><td>冬至</td><td>31.6</td></tr></tbody></table><div class="model"><b>模範解答</b>　春分・秋分の南中高度=90°−(緯度)なので、90−55=35より北緯35°。夏至は地軸の北端が太陽の方向へ23.4°傾くため、南中高度がその分だけ高くなり、55.0+23.4=78.4°となる。</div><div class="rubric"><b>採点ポイント</b><ul><li>北緯35°を正しく求めている</li><li>春分秋分の南中高度=90−緯度の関係を使っている</li><li>地軸が23.4°傾くことで夏至は高度が23.4°高くなると説明している</li></ul></div></div><div class="card" id="d32"><div class="qhead">問32　1時間ごとの弧の長さがすべて等しいことから、太陽の動きについて何がわかるか。またこの結果を使って、この日の日の出のおよその時刻を求めよ。</div><div class="tbl-cap">透明半球上に1時間ごとに記録した太陽の位置の間隔</div><table class="rtbl"><thead><tr><th>区間</th><th>弧の長さ[cm]</th></tr></thead><tbody><tr><td>日の出の点〜8時の点</td><td>3.6</td></tr><tr><td>8時〜9時</td><td>2.4</td></tr><tr><td>9時〜10時</td><td>2.4</td></tr><tr><td>10時〜11時</td><td>2.4</td></tr><tr><td>11時〜12時</td><td>2.4</td></tr></tbody></table><div class="model"><b>模範解答</b>　弧の長さが一定なので、太陽は透明半球上を一定の速さで動いている(1時間で2.4cm)。日の出の点から8時までの弧は3.6cmで、3.6÷2.4=1.5時間分にあたる。よって日の出は8時の1時間30分前で、およそ6時30分。</div><div class="rubric"><b>採点ポイント</b><ul><li>太陽が一定の速さ(一定の角速度)で動くと述べている</li><li>2.4cm=1時間の関係を使っている</li><li>3.6÷2.4=1.5時間から日の出を約6時30分と求めている</li></ul></div></div><div class="card" id="d33"><div class="qhead">問33　星Aは1時間あたり何度動いているか答えよ。また、この動き(日周運動)が起こる原因と、星がもとの位置に戻るまวにおよそ何時間かかるかを述べよ。</div><div class="tbl-cap">東の空に見える星Aの高度を1時間ごとに測定</div><table class="rtbl"><thead><tr><th>時刻</th><th>高度[°]</th></tr></thead><tbody><tr><td>20:00</td><td>10</td></tr><tr><td>21:00</td><td>25</td></tr><tr><td>22:00</td><td>40</td></tr><tr><td>23:00</td><td>55</td></tr></tbody></table><div class="model"><b>模範解答</b>　1時間で15°動いている(15°/時)。原因は地球が地軸を中心に1日で1回転(自転)しているため。360÷15=24より、およそ24時間で天球を1周してほぼもとの位置に戻る。</div><div class="rubric"><b>採点ポイント</b><ul><li>1時間あたり15°を求めている</li><li>原因が地球の自転であると述べている</li><li>360÷15=24時間(約1日)で1周すると述べている</li></ul></div></div><div class="card" id="d34"><div class="qhead">問34　8日と22日の月の名前をそれぞれ答えよ。また、月が日によって満ち欠けする理由を「太陽・地球・月の位置関係」の言葉を使って説明せよ。</div><div class="tbl-cap">約1週間ごとに観測した月の形</div><table class="rtbl"><thead><tr><th>観測日</th><th>月の形</th><th>よく見える時間帯</th></tr></thead><tbody><tr><td>1日</td><td>見えない(新月)</td><td>−</td></tr><tr><td>8日</td><td>右半分が光る半月</td><td>夕方〜真夜中</td></tr><tr><td>15日</td><td>満月</td><td>一晩中</td></tr><tr><td>22日</td><td>左半分が光る半月</td><td>真夜中〜明け方</td></tr></tbody></table><div class="model"><b>模範解答</b>　8日は上弦の月、22日は下弦の月。月は自ら光らず太陽の光を反射して光る。月が地球のまわりを公転して太陽・地球・月の位置関係が変わることで、地球から見える光った部分の形が変化するため満ち欠けが起こる。</div><div class="rubric"><b>採点ポイント</b><ul><li>8日=上弦の月、22日=下弦の月を正しく答えている</li><li>月は太陽の光を反射していると述べている</li><li>月の公転で太陽・地球・月の位置関係が変わるためと説明している</li></ul></div></div><div class="card" id="d35"><div class="qhead">問35　日がたつにつれ金星の見かけの直径が大きくなっているのはなぜか。また、直径が大きく見える時期の金星は、丸く見えるか欠けて見えるか、理由とともに答えよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">17</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">33</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">50</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">67</text>
+<polyline points="52.0,218.1 129.6,207.7 207.2,190.5 284.8,166.3 362.4,118.1 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="218.1" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="207.7" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">30</text>
+<circle cx="207.2" cy="190.5" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">60</text>
+<circle cx="284.8" cy="166.3" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">90</text>
+<circle cx="362.4" cy="118.1" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">120</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">150</text>
+<text x="52" y="16" font-size="11" fill="#666">（″(秒)）</text>
+</svg><div class="model"><b>模範解答</b>　金星が地球に近づいてきているため、見かけの直径が大きくなる。近づくほど金星は地球と太陽の間に来て、太陽の光の当たった面の多くが地球から見えなくなるため、大きく見える時期の金星は細く欠けた三日月形に見える。</div><div class="rubric"><b>採点ポイント</b><ul><li>金星が地球に近づくため大きく見えると述べている</li><li>近い金星は地球と太陽の間に位置すると述べている</li><li>大きく見える時期は細く欠けて見えると答えている</li></ul></div></div><div class="card" id="d36"><div class="qhead">問36　昼の長さが最も長い月と最も短い月を答えよ。また、季節によって昼の長さが変化する理由を、地軸の傾きと地球の公転に触れて説明せよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">4</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">8</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">13</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">17</text>
+<polyline points="52.0,119.4 87.3,107.0 122.5,91.9 157.8,75.3 193.1,62.9 228.4,56.0 263.6,58.8 298.9,71.2 334.2,86.3 369.5,102.9 404.7,116.7 440.0,122.2" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="119.4" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">1</text>
+<circle cx="87.3" cy="107.0" r="3" fill="#c0392b"/>
+<text x="87.3" y="272.0" font-size="9" fill="#333" text-anchor="middle">2</text>
+<circle cx="122.5" cy="91.9" r="3" fill="#c0392b"/>
+<text x="122.5" y="272.0" font-size="9" fill="#333" text-anchor="middle">3</text>
+<circle cx="157.8" cy="75.3" r="3" fill="#c0392b"/>
+<text x="157.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">4</text>
+<circle cx="193.1" cy="62.9" r="3" fill="#c0392b"/>
+<text x="193.1" y="272.0" font-size="9" fill="#333" text-anchor="middle">5</text>
+<circle cx="228.4" cy="56.0" r="3" fill="#c0392b"/>
+<text x="228.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">6</text>
+<circle cx="263.6" cy="58.8" r="3" fill="#c0392b"/>
+<text x="263.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">7</text>
+<circle cx="298.9" cy="71.2" r="3" fill="#c0392b"/>
+<text x="298.9" y="272.0" font-size="9" fill="#333" text-anchor="middle">8</text>
+<circle cx="334.2" cy="86.3" r="3" fill="#c0392b"/>
+<text x="334.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">9</text>
+<circle cx="369.5" cy="102.9" r="3" fill="#c0392b"/>
+<text x="369.5" y="272.0" font-size="9" fill="#333" text-anchor="middle">10</text>
+<circle cx="404.7" cy="116.7" r="3" fill="#c0392b"/>
+<text x="404.7" y="272.0" font-size="9" fill="#333" text-anchor="middle">11</text>
+<circle cx="440.0" cy="122.2" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">12</text>
+<text x="52" y="16" font-size="11" fill="#666">（時間）</text>
+</svg><div class="model"><b>模範解答</b>　最も長いのは6月、最も短いのは12月。地球は地軸を公転面に対して傾けたまま太陽のまわりを公転しているため、季節によって太陽の南中高度と昼の長さが変化する。北半球が太陽側に傾く夏至(6月)ごろは昼が長く、反対に傾く冬至(12月)ごろは昼が短くなる。</div><div class="rubric"><b>採点ポイント</b><ul><li>最長6月・最短12月を答えている</li><li>地軸が傾いたまま公転していることに触れている</li><li>夏は昼が長く冬は短くなる仕組みを南中高度や太陽側への傾きで説明している</li></ul></div></div><div class="card" id="d37"><div class="qhead">問37　表から、太陽からの距離と公転周期の間にはどんな関係があるといえるか。また、地球より内側を公転する金星が真夜中に見えない理由を説明せよ。</div><div class="tbl-cap">太陽系の惑星のデータ</div><table class="rtbl"><thead><tr><th>惑星</th><th>太陽からの距離[天文単位]</th><th>公転周期[年]</th></tr></thead><tbody><tr><td>水星</td><td>0.39</td><td>0.24</td></tr><tr><td>金星</td><td>0.72</td><td>0.62</td></tr><tr><td>地球</td><td>1.00</td><td>1.00</td></tr><tr><td>火星</td><td>1.52</td><td>1.88</td></tr><tr><td>木星</td><td>5.20</td><td>11.86</td></tr></tbody></table><div class="model"><b>模範解答</b>　太陽からの距離が大きい惑星ほど公転周期が長くなる。金星は地球より内側(太陽寄り)を公転する内惑星で、つねに太陽に近い方向にあるため、太陽と反対側の空になる真夜中には見えず、明け方の東の空か夕方の西の空にしか見えない。</div><div class="rubric"><b>採点ポイント</b><ul><li>距離が大きいほど公転周期が長いと述べている</li><li>金星が地球より内側を回る内惑星であると述べている</li><li>太陽に近い方向にあるため真夜中には見えないと説明している</li></ul></div></div><div class="card" id="d38"><div class="qhead">問38　黒点が日がたつにつれて東から西へ移動していることから、太陽についてどんなことがわかるか。また、ふちに近づくと黒点が楕円形につぶれて見えることから何がわかるか答えよ。</div><div class="tbl-cap">太陽の表面の黒点を数日間観測した記録</div><table class="rtbl"><thead><tr><th>観測日</th><th>黒点の位置と形</th></tr></thead><tbody><tr><td>1日目</td><td>東寄り・ほぼ円形</td></tr><tr><td>3日目</td><td>中央付近・ほぼ円形</td></tr><tr><td>5日目</td><td>西寄り・ほぼ円形</td></tr><tr><td>7日目</td><td>西のふち・細長い楕円形</td></tr></tbody></table><div class="model"><b>模範解答</b>　黒点が一定の向きに移動することから、太陽自身が自転していることがわかる。また、中央では円形の黒点がふちでは楕円につぶれて見えることから、太陽が平面ではなく球形(球体)であることがわかる。</div><div class="rubric"><b>採点ポイント</b><ul><li>黒点の移動から太陽が自転していると述べている</li><li>ふちで楕円につぶれることを根拠にしている</li><li>太陽が球形であると述べている</li></ul></div></div><div class="card" id="d39"><div class="qhead">問39　同じ時刻に観測しているのに、オリオン座は1か月で約何度、どの向きへ動いているか。またこの動き(年周運動)が起こる原因を答えよ。</div><div class="tbl-cap">オリオン座を毎月15日の午後8時に観測した位置</div><table class="rtbl"><thead><tr><th>観測日</th><th>南の空での位置</th></tr></thead><tbody><tr><td>12月15日</td><td>南東の低い空</td></tr><tr><td>1月15日</td><td>南東寄り</td></tr><tr><td>2月15日</td><td>ほぼ真南</td></tr><tr><td>3月15日</td><td>南西寄り</td></tr></tbody></table><div class="model"><b>模範解答</b>　同じ時刻の位置が1か月で約30°ずつ西へ移動している(3か月で約90°)。これは地球が太陽のまわりを1年かけて公転しているため、同じ時刻に見える星座の位置が少しずつ西へずれていく年周運動が起こるためである。</div><div class="rubric"><b>採点ポイント</b><ul><li>1か月で約30°西へ動くと述べている</li><li>原因が地球の公転であると述べている</li><li>公転により同時刻の星座が西へずれる(年周運動)と説明している</li></ul></div></div><div class="card" id="d40"><div class="qhead">問40　東経139.8°の東京で太陽が南中する時刻を、計算過程を示して求めよ。経度が1°違うと南中時刻は4分ずれるものとする。また、東京は明石より南中が早いか遅いか答えよ。</div><div class="tbl-cap">各都市の太陽が南中する時刻</div><table class="rtbl"><thead><tr><th>都市</th><th>東経[°]</th><th>南中時刻</th></tr></thead><tbody><tr><td>明石</td><td>135.0</td><td>12:00</td></tr><tr><td>東京</td><td>139.8</td><td>?</td></tr></tbody></table><div class="model"><b>模範解答</b>　経度の差は139.8−135.0=4.8°。時刻のずれは4.8×4=19.2分、約19分。東京は明石より東にあり、東ほど早く南中するので、12:00より約19分早い11時41分ごろ南中する。よって明石より早い。</div><div class="rubric"><b>採点ポイント</b><ul><li>経度差4.8°を求めている</li><li>4.8×4≒19分のずれを計算している</li><li>東にある東京は明石より早く、約11時41分と答えている</li></ul></div></div><footer>地域教育工房</footer></body></html>

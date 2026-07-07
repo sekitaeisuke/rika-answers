@@ -1,0 +1,469 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><style>
+:root { --bg:#f7fdfb; --card:#fff; --ink:#22303a; --sub:#2f7d5f; --line:#cfe6df;
+        --brand:#2f8f7f; --ans:#c05a2b; --ansbg:#eef6f3; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#12181a; --card:#1b2427; --ink:#e2ede9; --sub:#7fc9b4; --line:#2b3a36;
+          --brand:#4fb59f; --ans:#e0925f; --ansbg:#182420; } }
+* { box-sizing:border-box; }
+body { font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP","Meiryo",sans-serif;
+       background:var(--bg); color:var(--ink); margin:0; padding:0 14px 60px; line-height:1.6;
+       -webkit-text-size-adjust:100%; }
+header { position:sticky; top:0; background:var(--bg); border-bottom:2px solid var(--line);
+         padding:10px 0; margin-bottom:8px; display:flex; gap:14px; align-items:center; font-size:14px; }
+header a { color:var(--brand); text-decoration:none; font-weight:bold; }
+h1 { font-size:20px; color:var(--sub); margin:14px 0 4px; }
+h2.unit { font-size:17px; color:var(--brand); margin:26px 0 8px; padding:8px 10px;
+          background:var(--ansbg); border-radius:8px; scroll-margin-top:60px; }
+.qa { display:flex; gap:8px; padding:7px 4px; border-bottom:1px dotted var(--line); font-size:15px; }
+.qno { color:var(--brand); font-weight:bold; min-width:2.2em; text-align:right; }
+.qtext { flex:1; }
+.ans { color:var(--ans); font-weight:bold; }
+.hint { color:var(--sub); font-size:12px; margin-left:6px; }
+.card { border:1.4px solid var(--line); border-radius:10px; padding:12px 14px; margin:14px 0; background:var(--card); }
+.tag { display:inline-block; background:var(--brand); color:#fff; font-size:12px; padding:2px 10px;
+       border-radius:12px; margin-bottom:6px; }
+.qhead { font-weight:bold; margin-bottom:4px; }
+.given { background:var(--ansbg); border-left:4px solid var(--brand); padding:6px 10px; margin:6px 0; font-size:13px; }
+.model { background:var(--ansbg); border-left:4px solid var(--ans); padding:8px 12px; margin-top:8px; border-radius:4px; }
+.answer { color:var(--ans); font-weight:bold; margin-top:6px; }
+.rubric { font-size:13px; color:var(--sub); margin-top:8px; }
+.rubric li { margin:3px 0; }
+.miss { font-size:13px; color:#c07a3a; margin-top:6px; }
+svg.fig { width:100%; max-width:460px; height:auto; display:block; margin:10px auto; background:#fffdf8; border-radius:6px; }
+table.rtbl { border-collapse:collapse; margin:10px auto; font-size:13px; }
+table.rtbl th, table.rtbl td { border:1px solid var(--line); padding:4px 10px; text-align:center; }
+table.rtbl th { background:var(--ansbg); }
+.tbl-cap { text-align:center; font-size:12px; color:var(--sub); margin-top:8px; }
+.toc a { display:block; padding:9px 12px; margin:6px 0; background:var(--card);
+         border:1px solid var(--line); border-radius:8px; color:var(--ink); text-decoration:none; }
+.toc .g { margin-top:22px; font-weight:bold; color:var(--sub); font-size:16px; }
+footer { color:var(--sub); font-size:12px; text-align:center; margin-top:30px; }
+</style><title>資料 解答</title></head><body><header><a href="../index.html">≡ 目次</a><span>中学1年 理科　解答</span></header><h1>資料・グラフ　模範解答・採点ポイント</h1><div class="card" id="d1"><div class="qhead">問1　表から金属A〜Cの密度をそれぞれ求めよ。また、A〜Cを水に入れたとき、水に浮くものがあれば記号で答え、なければ「なし」と書け。理由も述べよ。</div><div class="tbl-cap">金属A〜Cの質量と体積（水の密度は1.0 g/cm³）</div><table class="rtbl"><thead><tr><th>物質</th><th>質量[g]</th><th>体積[cm³]</th></tr></thead><tbody><tr><td>金属A</td><td>54</td><td>20</td></tr><tr><td>金属B</td><td>158</td><td>20</td></tr><tr><td>金属C</td><td>179</td><td>20</td></tr></tbody></table><div class="model"><b>模範解答</b>　密度＝質量÷体積。A＝54÷20＝2.7 g/cm³、B＝158÷20＝7.9 g/cm³、C＝179÷20＝8.95 g/cm³。水の密度1.0 g/cm³よりA・B・Cすべて密度が大きいので、水に浮くものはなく「なし」。（密度が水より大きい物質は水に沈むため）</div><div class="rubric"><b>採点ポイント</b><ul><li>A=2.7、B=7.9、C=8.95 g/cm³ を密度=質量÷体積で正しく計算している</li><li>水に浮くものは「なし」と答えている</li><li>3つとも密度が水（1.0）より大きいから沈む、という理由を述べている</li></ul></div></div><div class="card" id="d2"><div class="qhead">問2　60℃の水100gに硝酸カリウムを溶けるだけ溶かした。(1)溶けている硝酸カリウムは何gか。(2)この水溶液を20℃まで冷やすと、出てくる結晶は約何gか、グラフの値を使って求めよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">70</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">141</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">211</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">282</text>
+<polyline points="52.0,245.1 129.6,230.2 207.2,203.8 284.8,167.0 362.4,118.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="245.1" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="230.2" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">20</text>
+<circle cx="207.2" cy="203.8" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">40</text>
+<circle cx="284.8" cy="167.0" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">60</text>
+<circle cx="362.4" cy="118.0" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">80</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">100</text>
+<text x="52" y="16" font-size="11" fill="#666">（g）</text>
+</svg><div class="model"><b>模範解答</b>　(1)グラフより60℃の溶解度は109gなので、溶けているのは109g。(2)20℃の溶解度は31.6gなので、溶けきれずに出てくる結晶は109−31.6＝77.4g（約77g）。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)60℃で109gと読み取れている</li><li>(2)20℃で31.6gと読み取れている</li><li>(2)109−31.6＝77.4g（約77g）と差で求めている</li></ul></div></div><div class="card" id="d3"><div class="qhead">問3　塩化ナトリウムは、水溶液を高温から冷やしても結晶がほとんど得られない。硝酸カリウム（0℃で13.3g、100℃で245g）と比べながら、その理由をグラフの特徴を根拠に説明せよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">11</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">23</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">34</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">45</text>
+<polyline points="52.0,74.3 129.6,73.8 207.2,71.3 284.8,67.2 362.4,62.6 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="74.3" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="73.8" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">20</text>
+<circle cx="207.2" cy="71.3" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">40</text>
+<circle cx="284.8" cy="67.2" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">60</text>
+<circle cx="362.4" cy="62.6" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">80</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">100</text>
+<text x="52" y="16" font-size="11" fill="#666">（g）</text>
+</svg><div class="model"><b>模範解答</b>　塩化ナトリウムの溶解度は0℃で35.7g、100℃で39.3gとほとんど変化せず、温度による差が小さい。そのため高温で溶かした水溶液を冷やしても、溶けきれなくなる量がわずかしかなく、結晶がほとんど出てこない。一方、硝酸カリウムは温度で溶解度が大きく変わるので、冷やすと多くの結晶が得られる。</div><div class="rubric"><b>採点ポイント</b><ul><li>塩化ナトリウムは温度が変わっても溶解度がほとんど変化しない（グラフがほぼ水平）と指摘している</li><li>そのため冷やしても溶けきれなくなる量が少なく結晶が出ないと説明している</li><li>硝酸カリウムは溶解度の温度変化が大きいから結晶が得られる、と対比している</li></ul></div></div><div class="card" id="d4"><div class="qhead">問4　表の性質をもとに、アンモニアを集めるのに最も適した方法を、水上置換法・上方置換法・下方置換法から選び、その方法を選ぶ理由を2つの性質に触れて説明せよ。</div><div class="tbl-cap">4種類の気体の性質</div><table class="rtbl"><thead><tr><th>気体</th><th>水へのとけ方</th><th>空気と比べた密度</th><th>色・におい</th></tr></thead><tbody><tr><td>酸素</td><td>とけにくい</td><td>少し大きい</td><td>無色・無臭</td></tr><tr><td>二酸化炭素</td><td>少しとける</td><td>大きい</td><td>無色・無臭</td></tr><tr><td>水素</td><td>とけにくい</td><td>非常に小さい</td><td>無色・無臭</td></tr><tr><td>アンモニア</td><td>非常によくとける</td><td>小さい</td><td>無色・刺激臭</td></tr></tbody></table><div class="model"><b>模範解答</b>　上方置換法。理由は、アンモニアは水に非常によくとけるので水上置換法では集められず、また空気より密度が小さい（軽い）ので上方にたまるから、容器を逆さにして上から集める上方置換法が適している。</div><div class="rubric"><b>採点ポイント</b><ul><li>上方置換法を選んでいる</li><li>水に非常によくとけるので水上置換法が使えないことに触れている</li><li>空気より密度が小さい（軽い）ので上方にたまることに触れている</li></ul></div></div><div class="card" id="d5"><div class="qhead">問5　表（グラフ）のように、固体を加熱すると4〜8分の間、温度が80℃で一定になった。(1)この温度を何というか。(2)6分のとき、この物質はどのような状態になっているか説明せよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">32</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">63</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">95</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">126</text>
+<polyline points="52.0,219.6 129.6,165.1 207.2,110.5 284.8,110.5 362.4,110.5 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="219.6" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="165.1" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">2</text>
+<circle cx="207.2" cy="110.5" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">4</text>
+<circle cx="284.8" cy="110.5" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">6</text>
+<circle cx="362.4" cy="110.5" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">8</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">10</text>
+<text x="52" y="16" font-size="11" fill="#666">（℃）</text>
+</svg><div class="model"><b>模範解答</b>　(1)融点。(2)6分は温度が一定の区間にあり、固体がとけて液体に変化している最中なので、固体と液体が混ざった状態になっている。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)80℃で一定になる温度を融点と答えている</li><li>(2)固体がとけて液体に変化している途中と述べている</li><li>(2)固体と液体が混ざった状態であると述べている</li></ul></div></div><div class="card" id="d6"><div class="qhead">問6　グラフの密度をもとに、氷・アルミニウム・鉄・エタノールをそれぞれ水に入れたとき、水に浮くものと沈むものに分類せよ。判断の基準も書け。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">2</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">5</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">7</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">9</text>
+<rect x="65.6" y="225.0" width="46.8" height="19.0" fill="#5b8db8"/>
+<text x="89.0" y="221.0" font-size="10" fill="#333" text-anchor="middle">0.79</text>
+<text x="89.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">エタノール</text>
+<rect x="143.6" y="221.9" width="46.8" height="22.1" fill="#5b8db8"/>
+<text x="167.0" y="217.9" font-size="10" fill="#333" text-anchor="middle">0.92</text>
+<text x="167.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">氷</text>
+<rect x="221.6" y="220.0" width="46.8" height="24.0" fill="#5b8db8"/>
+<text x="245.0" y="216.0" font-size="10" fill="#333" text-anchor="middle">1</text>
+<text x="245.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">水</text>
+<rect x="299.6" y="179.2" width="46.8" height="64.8" fill="#5b8db8"/>
+<text x="323.0" y="175.2" font-size="10" fill="#333" text-anchor="middle">2.7</text>
+<text x="323.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">アルミニウム</text>
+<rect x="377.6" y="54.4" width="46.8" height="189.6" fill="#5b8db8"/>
+<text x="401.0" y="50.4" font-size="10" fill="#333" text-anchor="middle">7.9</text>
+<text x="401.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">鉄</text>
+<text x="50" y="16" font-size="11" fill="#666">（g/cm³）</text>
+</svg><div class="model"><b>模範解答</b>　水の密度1.0 g/cm³より密度が小さいものは浮き、大きいものは沈む。浮くもの：氷（0.92）・エタノール（0.79。ただし水と混ざり合う）。沈むもの：アルミニウム（2.7）・鉄（7.9）。</div><div class="rubric"><b>採点ポイント</b><ul><li>水（1.0）より密度が小さいと浮き、大きいと沈むという基準を書いている</li><li>氷が水に浮くと判断している</li><li>アルミニウムと鉄が水に沈むと判断している</li></ul></div></div><div class="card" id="d7"><div class="qhead">問7　表の1行目（食塩25g、水100g）の食塩水について、質量パーセント濃度を求めよ。また、2行目（食塩40g、水160g）の濃度と比べて、濃さはどうなっているか答えよ。</div><div class="tbl-cap">食塩水をつくった実験の記録</div><table class="rtbl"><thead><tr><th>溶質（食塩）[g]</th><th>溶媒（水）[g]</th><th>水溶液の質量[g]</th></tr></thead><tbody><tr><td>25</td><td>100</td><td>125</td></tr><tr><td>40</td><td>160</td><td>200</td></tr></tbody></table><div class="model"><b>模範解答</b>　質量パーセント濃度＝溶質の質量÷水溶液の質量×100。1行目＝25÷125×100＝20％。2行目＝40÷200×100＝20％。どちらも20％で、濃さは同じ。</div><div class="rubric"><b>採点ポイント</b><ul><li>1行目＝25÷125×100＝20％ と溶質÷水溶液全体で計算している</li><li>2行目も40÷200×100＝20％ と求めている</li><li>2つの濃度は同じ（等しい）と答えている</li></ul></div></div><div class="card" id="d8"><div class="qhead">問8　60℃の水100gに硝酸カリウムと塩化ナトリウムをそれぞれ溶けるだけ溶かし、20℃まで冷やした。(1)それぞれ出てくる結晶は約何gか求めよ。(2)再結晶で純粋な物質を多く取り出しやすいのはどちらか、理由とともに答えよ。</div><div class="tbl-cap">水100gに溶ける最大量（溶解度）の比較</div><table class="rtbl"><thead><tr><th>物質</th><th>60℃[g]</th><th>20℃[g]</th></tr></thead><tbody><tr><td>硝酸カリウム</td><td>109</td><td>31.6</td></tr><tr><td>塩化ナトリウム</td><td>37.1</td><td>35.8</td></tr></tbody></table><div class="model"><b>模範解答</b>　(1)硝酸カリウム＝109−31.6＝77.4g（約77g）、塩化ナトリウム＝37.1−35.8＝1.3g。(2)硝酸カリウム。温度による溶解度の差が大きく、冷やしたときに出てくる結晶の量が多いから、再結晶で取り出しやすい。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)硝酸カリウム77.4g（約77g）を109−31.6で求めている</li><li>(1)塩化ナトリウム1.3g を37.1−35.8で求めている</li><li>(2)硝酸カリウムを選び、溶解度の温度差が大きく結晶が多く出るためと理由づけている</li></ul></div></div><div class="card" id="d9"><div class="qhead">問9　水とエタノールの混合物を蒸留した。グラフでは78〜80℃付近で温度の上がり方がゆるやかになった。(1)このとき先に多く出てくる液体は水とエタノールのどちらか。(2)そう判断できる理由を沸点にふれて説明せよ。（水の沸点100℃、エタノールの沸点約78℃）</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">29</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">57</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">86</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">115</text>
+<polyline points="52.0,206.0 129.6,136.0 207.2,100.0 284.8,96.0 362.4,66.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="206.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="136.0" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">3</text>
+<circle cx="207.2" cy="100.0" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">6</text>
+<circle cx="284.8" cy="96.0" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">9</text>
+<circle cx="362.4" cy="66.0" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">12</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">15</text>
+<text x="52" y="16" font-size="11" fill="#666">（℃）</text>
+</svg><div class="model"><b>模範解答</b>　(1)エタノール。(2)エタノールの沸点は約78℃で水の100℃より低く、78〜80℃付近でグラフの上昇がゆるやかになっているのは、沸点の低いエタノールが先に沸騰して気体になり出てきているためだから。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)エタノールを選んでいる</li><li>(2)エタノールの沸点(約78℃)が水(100℃)より低いことに触れている</li><li>(2)沸点の低いエタノールが先に沸騰して出てくると説明している</li></ul></div></div><div class="card" id="d10"><div class="qhead">問10　円グラフは空気にふくまれる気体の体積の割合を表している。(1)最も多くふくまれる気体は何か。(2)酸素の割合はおよそ何％か。(3)ものを燃やすはたらきがあるのはどちらの気体か答えよ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<path d="M150,150 L150.0,40.0 A110,110 0 1 1 41.9,129.4 Z" fill="#5b8db8" stroke="#fff"/>
+<rect x="300" y="29" width="14" height="14" fill="#5b8db8"/>
+<text x="320" y="40" font-size="12" fill="#333">窒素 78%</text>
+<path d="M150,150 L41.9,129.4 A110,110 0 0 1 143.1,40.2 Z" fill="#c0873f" stroke="#fff"/>
+<rect x="300" y="55" width="14" height="14" fill="#c0873f"/>
+<text x="320" y="66" font-size="12" fill="#333">酸素 21%</text>
+<path d="M150,150 L143.1,40.2 A110,110 0 0 1 150.0,40.0 Z" fill="#6fa96f" stroke="#fff"/>
+<rect x="300" y="81" width="14" height="14" fill="#6fa96f"/>
+<text x="320" y="92" font-size="12" fill="#333">その他（二酸化炭素・アルゴンなど） 1%</text>
+</svg><div class="model"><b>模範解答</b>　(1)窒素。(2)およそ21％。(3)酸素。（酸素にはものを燃やすはたらき＝助燃性があり、窒素にはない）</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)最も多いのは窒素と答えている</li><li>(2)酸素は約21％と読み取っている</li><li>(3)ものを燃やすはたらきがあるのは酸素と答えている</li></ul></div></div><div class="card" id="d11"><div class="qhead">問11　同じ大きさの植物を用い、条件をそろえて一定時間置いた。葉の裏側から蒸散した水の量は何mLか。またそれがどの装置の差から求められるかを説明しなさい。</div><div class="tbl-cap">蒸散量を調べる実験（水面には油をたらす）</div><table class="rtbl"><thead><tr><th>装置</th><th>葉への処理</th><th>水の減少量[mL]</th></tr></thead><tbody><tr><td>A</td><td>何もしない</td><td>7.0</td></tr><tr><td>B</td><td>葉の裏にワセリンをぬる</td><td>2.0</td></tr><tr><td>C</td><td>葉の表にワセリンをぬる</td><td>5.5</td></tr><tr><td>D</td><td>すべての葉にワセリンをぬる</td><td>0.5</td></tr></tbody></table><div class="model"><b>模範解答</b>　AとBの差から求める。BはAから葉の裏の蒸散をなくしたものなので、A−B＝7.0−2.0＝5.0mLが葉の裏側からの蒸散量。</div><div class="rubric"><b>採点ポイント</b><ul><li>5.0mLと答えている</li><li>A−Bの差で求めると示している</li><li>Bは裏の気孔をふさいだものなので差が裏側の蒸散量になる、と説明している</li></ul></div></div><div class="card" id="d12"><div class="qhead">問12　横軸は光の強さ（千ルクス）、縦軸は二酸化炭素の吸収量（＋が吸収、−が放出）である。光の強さが0のとき二酸化炭素を放出しているのはなぜか。また、光を強くしても吸収量が増えなくなる理由も答えなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">-2</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">4</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">6</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">9</text>
+<polyline points="52.0,256.0 129.6,173.9 207.2,112.2 284.8,71.2 362.4,50.6 440.0,50.6" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="173.9" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">2</text>
+<circle cx="207.2" cy="112.2" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">4</text>
+<circle cx="284.8" cy="71.2" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">6</text>
+<circle cx="362.4" cy="50.6" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">8</text>
+<circle cx="440.0" cy="50.6" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">10</text>
+<text x="52" y="16" font-size="11" fill="#666">（mg/時）</text>
+</svg><div class="model"><b>模範解答</b>　光が0のときは光合成が行われず呼吸だけが行われるため、二酸化炭素を放出する。光が十分に強くなると光合成がそれ以上速くならず頭打ち（光飽和）になるため、吸収量は増えなくなる。</div><div class="rubric"><b>採点ポイント</b><ul><li>0のときは呼吸だけが行われCO2を放出する、と説明</li><li>強い光では光合成が飽和して一定になる、と説明</li><li>グラフの値（−2、頭打ちの8付近）を根拠にしている</li></ul></div></div><div class="card" id="d13"><div class="qhead">問13　グラフから気孔の分布の特徴を読み取り、それが蒸散とどのように関係しているかを説明しなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">13</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">26</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">40</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">53</text>
+<rect x="89.0" y="211.0" width="117.0" height="33.0" fill="#5b8db8"/>
+<text x="147.5" y="207.0" font-size="10" fill="#333" text-anchor="middle">8</text>
+<text x="147.5" y="260.0" font-size="10" fill="#333" text-anchor="middle">表側</text>
+<rect x="284.0" y="54.4" width="117.0" height="189.6" fill="#5b8db8"/>
+<text x="342.5" y="50.4" font-size="10" fill="#333" text-anchor="middle">46</text>
+<text x="342.5" y="260.0" font-size="10" fill="#333" text-anchor="middle">裏側</text>
+<text x="50" y="16" font-size="11" fill="#666">（個/mm²）</text>
+</svg><div class="model"><b>模範解答</b>　気孔は表側より裏側に多い（表8個、裏46個）。蒸散は主に気孔で起こるので、蒸散は葉の裏側でさかんに行われる。裏側に多いことで直射日光による過剰な蒸散をおさえられる。</div><div class="rubric"><b>採点ポイント</b><ul><li>気孔は裏側に多いと読み取っている</li><li>蒸散は気孔で起こるので裏側で多い、と関係づけている</li><li>数値（8個と46個）にふれている</li></ul></div></div><div class="card" id="d14"><div class="qhead">問14　Aの液が青色になった理由を「光合成」の語を使って説明しなさい。また、この実験でCを用意した目的も答えなさい。</div><div class="tbl-cap">オオカナダモとBTB液の実験（はじめ息をふきこみ緑色にした）</div><table class="rtbl"><thead><tr><th>試験管</th><th>オオカナダモ</th><th>光</th><th>BTB液の色</th></tr></thead><tbody><tr><td>A</td><td>あり</td><td>当てる</td><td>青</td></tr><tr><td>B</td><td>あり</td><td>当てない(暗所)</td><td>黄</td></tr><tr><td>C</td><td>なし</td><td>当てる</td><td>緑</td></tr></tbody></table><div class="model"><b>模範解答</b>　Aではオオカナダモが光合成を行い水中の二酸化炭素を吸収したため、液がアルカリ性側に戻って青色になった。Cはオオカナダモを入れずに同じ条件にした対照実験で、色の変化がオオカナダモのはたらきによることを確かめる目的で用意した。</div><div class="rubric"><b>採点ポイント</b><ul><li>Aは光合成でCO2が吸収されアルカリ性になり青、と説明</li><li>Cはオオカナダモなしの対照実験と述べている</li><li>色変化がオオカナダモのはたらきによると確かめるため、と目的を説明</li></ul></div></div><div class="card" id="d15"><div class="qhead">問15　蒸散量が最も多くなる時刻を答え、その時刻に蒸散がさかんになる理由を説明しなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">10</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">20</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">30</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">40</text>
+<polyline points="52.0,227.4 149.0,141.7 246.0,56.0 343.0,96.0 440.0,198.9" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="227.4" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">6</text>
+<circle cx="149.0" cy="141.7" r="3" fill="#c0392b"/>
+<text x="149.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">9</text>
+<circle cx="246.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="246.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">12</text>
+<circle cx="343.0" cy="96.0" r="3" fill="#c0392b"/>
+<text x="343.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">15</text>
+<circle cx="440.0" cy="198.9" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">18</text>
+<text x="52" y="16" font-size="11" fill="#666">（g/時）</text>
+</svg><div class="model"><b>模範解答</b>　12時ごろに最大（35g/時）になる。この時刻は日ざしが強く気温が高いため気孔が開き、蒸散がさかんになるから。</div><div class="rubric"><b>採点ポイント</b><ul><li>12時ごろ（最大35g/時）と読み取っている</li><li>日射が強く気温が高いことにふれている</li><li>気孔が開いて蒸散がさかんになる、と説明している</li></ul></div></div><div class="card" id="d16"><div class="qhead">問16　呼吸量は光の強さに関係なく一定とする。光の強さが6のとき、植物が光合成で実際に吸収した二酸化炭素の量（真の光合成量）は何mg/時か求めなさい。</div><div class="tbl-cap">光の強さと二酸化炭素の出入り（＋は吸収、−は放出）</div><table class="rtbl"><thead><tr><th>光の強さ</th><th>CO2の出入り[mg/時]</th></tr></thead><tbody><tr><td>0(暗黒)</td><td>-3</td></tr><tr><td>1</td><td>0</td></tr><tr><td>2</td><td>+3</td></tr><tr><td>4</td><td>+6</td></tr><tr><td>6</td><td>+7</td></tr></tbody></table><div class="model"><b>模範解答</b>　暗黒（光の強さ0）では呼吸だけで3mg/時放出しているので、呼吸量は3mg/時。光の強さ6での見かけの吸収は＋7mg/時なので、真の光合成量＝見かけの吸収7＋呼吸3＝10mg/時。</div><div class="rubric"><b>採点ポイント</b><ul><li>暗黒の−3から呼吸量を3mg/時と読み取っている</li><li>真の光合成量＝見かけの吸収＋呼吸、と考えている</li><li>10mg/時と正しく計算している</li></ul></div></div><div class="card" id="d17"><div class="qhead">問17　最も種類が多い植物群を答えなさい。また、その植物群と裸子植物・シダ植物・コケ植物とを分ける特徴をそれぞれ簡単に説明しなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<path d="M150,150 L150.0,40.0 A110,110 0 1 1 76.4,68.2 Z" fill="#5b8db8" stroke="#fff"/>
+<rect x="300" y="29" width="14" height="14" fill="#5b8db8"/>
+<text x="320" y="40" font-size="12" fill="#333">被子植物 88%</text>
+<path d="M150,150 L76.4,68.2 A110,110 0 0 1 118.7,44.6 Z" fill="#c0873f" stroke="#fff"/>
+<rect x="300" y="55" width="14" height="14" fill="#c0873f"/>
+<text x="320" y="66" font-size="12" fill="#333">コケ植物 7%</text>
+<path d="M150,150 L118.7,44.6 A110,110 0 0 1 147.6,40.0 Z" fill="#6fa96f" stroke="#fff"/>
+<rect x="300" y="81" width="14" height="14" fill="#6fa96f"/>
+<text x="320" y="92" font-size="12" fill="#333">シダ植物 4%</text>
+<path d="M150,150 L147.6,40.0 A110,110 0 0 1 150.0,40.0 Z" fill="#b56b6b" stroke="#fff"/>
+<rect x="300" y="107" width="14" height="14" fill="#b56b6b"/>
+<text x="320" y="118" font-size="12" fill="#333">裸子植物 0%</text>
+</svg><div class="model"><b>模範解答</b>　最も多いのは被子植物。被子植物は胚珠が子房に包まれている種子植物で、裸子植物は子房がなく胚珠がむき出しになっている。シダ植物・コケ植物は種子をつくらず胞子でふえる。</div><div class="rubric"><b>採点ポイント</b><ul><li>被子植物が最も多いと読み取っている</li><li>被子植物は胚珠が子房に包まれる、裸子植物は胚珠がむき出し、と区別している</li><li>シダ・コケは胞子でふえる（種子をつくらない）と述べている</li></ul></div></div><div class="card" id="d18"><div class="qhead">問18　蒸散が最も盛んになる条件を答えなさい。また、明るさ（明暗）と風が蒸散量におよぼす影響を、グラフをもとにそれぞれ説明しなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">3</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">7</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">10</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">14</text>
+<rect x="69.5" y="54.4" width="58.5" height="189.6" fill="#5b8db8"/>
+<text x="98.8" y="50.4" font-size="10" fill="#333" text-anchor="middle">12</text>
+<text x="98.8" y="260.0" font-size="10" fill="#333" text-anchor="middle">明るい・風あり</text>
+<rect x="167.0" y="117.6" width="58.5" height="126.4" fill="#5b8db8"/>
+<text x="196.2" y="113.6" font-size="10" fill="#333" text-anchor="middle">8</text>
+<text x="196.2" y="260.0" font-size="10" fill="#333" text-anchor="middle">明るい・風なし</text>
+<rect x="264.5" y="180.8" width="58.5" height="63.2" fill="#5b8db8"/>
+<text x="293.8" y="176.8" font-size="10" fill="#333" text-anchor="middle">4</text>
+<text x="293.8" y="260.0" font-size="10" fill="#333" text-anchor="middle">暗い・風あり</text>
+<rect x="362.0" y="212.4" width="58.5" height="31.6" fill="#5b8db8"/>
+<text x="391.2" y="208.4" font-size="10" fill="#333" text-anchor="middle">2</text>
+<text x="391.2" y="260.0" font-size="10" fill="#333" text-anchor="middle">暗い・風なし</text>
+<text x="50" y="16" font-size="11" fill="#666">（mL）</text>
+</svg><div class="model"><b>模範解答</b>　「明るい・風あり」が最も多く12mL。明るいほうが蒸散が多いのは、明るいと気孔が開くため。風があるほうが多いのは、風が葉の表面の湿った空気を動かし、蒸散を進めるため。</div><div class="rubric"><b>採点ポイント</b><ul><li>最も多い条件は「明るい・風あり」（12mL）と答えている</li><li>明るいと気孔が開き蒸散が多い、と説明</li><li>風があると湿った空気が動き蒸散が進む、と説明</li></ul></div></div><div class="card" id="d19"><div class="qhead">問19　光合成の速さが最も大きくなるおよその温度を答えなさい。また、50℃で光合成の速さが急に小さくなる理由を説明しなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">2</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">5</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">7</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">9</text>
+<polyline points="52.0,256.0 129.6,206.0 207.2,131.0 284.8,56.0 362.4,106.0 440.0,231.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="206.0" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">10</text>
+<circle cx="207.2" cy="131.0" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">20</text>
+<circle cx="284.8" cy="56.0" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">30</text>
+<circle cx="362.4" cy="106.0" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">40</text>
+<circle cx="440.0" cy="231.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">50</text>
+<text x="52" y="16" font-size="11" fill="#666">（mg/時）</text>
+</svg><div class="model"><b>模範解答</b>　30℃付近で最も大きくなる（8mg/時）。50℃のような高温では光合成にかかわる体内のはたらき（酵素などのはたらき）が低下するため、光合成の速さが急に小さくなる。</div><div class="rubric"><b>採点ポイント</b><ul><li>30℃付近で最大（8mg/時）と読み取っている</li><li>50℃で小さくなると読み取っている</li><li>高温でからだのはたらき（酵素のはたらき）が低下するため、と説明している</li></ul></div></div><div class="card" id="d20"><div class="qhead">問20　横軸は時刻である。昼の12時ごろに二酸化炭素濃度が低くなり、夜（0時や24時ごろ）に高くなるのはなぜか。光合成と呼吸に着目して説明しなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<polyline points="52.0,60.3 116.7,56.0 181.3,82.1 246.0,116.9 310.7,103.8 375.3,69.0 440.0,60.3" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="60.3" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="116.7" cy="56.0" r="3" fill="#c0392b"/>
+<text x="116.7" y="272.0" font-size="9" fill="#333" text-anchor="middle">4</text>
+<circle cx="181.3" cy="82.1" r="3" fill="#c0392b"/>
+<text x="181.3" y="272.0" font-size="9" fill="#333" text-anchor="middle">8</text>
+<circle cx="246.0" cy="116.9" r="3" fill="#c0392b"/>
+<text x="246.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">12</text>
+<circle cx="310.7" cy="103.8" r="3" fill="#c0392b"/>
+<text x="310.7" y="272.0" font-size="9" fill="#333" text-anchor="middle">16</text>
+<circle cx="375.3" cy="69.0" r="3" fill="#c0392b"/>
+<text x="375.3" y="272.0" font-size="9" fill="#333" text-anchor="middle">20</text>
+<circle cx="440.0" cy="60.3" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">24</text>
+<text x="52" y="16" font-size="11" fill="#666">（%）</text>
+</svg><div class="model"><b>模範解答</b>　昼は光が当たり光合成がさかんで、呼吸で出す量より多くの二酸化炭素を吸収するため濃度が下がる。夜は光合成が行われず呼吸だけで二酸化炭素を放出するため、濃度が高くなる。</div><div class="rubric"><b>採点ポイント</b><ul><li>昼は光合成でCO2が吸収され濃度が下がる、と説明</li><li>夜は光合成が止まり呼吸だけでCO2を放出し濃度が上がる、と説明</li><li>グラフの値（12時ごろ最低・夜に最高）を根拠にしている</li></ul></div></div><div class="card" id="d21"><div class="qhead">問21　この表は、あるばねに加えた力の大きさとばねののびを測定した結果である。(1)力の大きさとばねののびにはどのような関係があるか答えよ。(2)このばねに6.0Nの力を加えたときののびは何cmになるか、表から考えて求めよ。</div><div class="tbl-cap">ばねに加えた力とばねののび</div><table class="rtbl"><thead><tr><th>力[N]</th><th>ばねののび[cm]</th></tr></thead><tbody><tr><td>0</td><td>0</td></tr><tr><td>1</td><td>2</td></tr><tr><td>2</td><td>4</td></tr><tr><td>3</td><td>6</td></tr><tr><td>4</td><td>8</td></tr></tbody></table><div class="model"><b>模範解答</b>　(1)力の大きさとばねののびは比例している（フックの法則）。1Nあたり2cmのびる。(2)1Nで2cmのびるので、6.0N×2cm/N＝12cm。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)「比例（フックの法則）」と答えている</li><li>(1)1Nあたり2cmのびることに触れている</li><li>(2)12cmと正しく求めている</li><li>(2)比例関係を使った求め方が説明できている</li></ul></div></div><div class="card" id="d22"><div class="qhead">問22　このグラフは、別のばねについて力の大きさ（横軸[N]）とばねののび（縦軸[cm]）の関係を表したものである。(1)グラフの傾き（1Nあたりのばねののび）は何cmか。(2)このばねを15cmのばすには何Nの力が必要か、グラフから読み取れ。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">4</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">9</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">13</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">17</text>
+<polyline points="52.0,256.0 129.6,216.0 207.2,176.0 284.8,136.0 362.4,96.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="256.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">0</text>
+<circle cx="129.6" cy="216.0" r="3" fill="#c0392b"/>
+<text x="129.6" y="272.0" font-size="9" fill="#333" text-anchor="middle">1</text>
+<circle cx="207.2" cy="176.0" r="3" fill="#c0392b"/>
+<text x="207.2" y="272.0" font-size="9" fill="#333" text-anchor="middle">2</text>
+<circle cx="284.8" cy="136.0" r="3" fill="#c0392b"/>
+<text x="284.8" y="272.0" font-size="9" fill="#333" text-anchor="middle">3</text>
+<circle cx="362.4" cy="96.0" r="3" fill="#c0392b"/>
+<text x="362.4" y="272.0" font-size="9" fill="#333" text-anchor="middle">4</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">5</text>
+<text x="52" y="16" font-size="11" fill="#666">（cm）</text>
+</svg><div class="model"><b>模範解答</b>　(1)グラフは原点を通る直線で、1Nで3cmのびているので傾きは3cm/N。(2)グラフより、のびが15cmになるのは力が5Nのとき。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)3cm（3cm/N）と答えている</li><li>(1)原点を通る直線＝比例だと読み取れている</li><li>(2)5Nと正しく読み取っている</li></ul></div></div><div class="card" id="d23"><div class="qhead">問23　稲光が見えてから雷鳴が聞こえるまでの時間と、雷が発生した場所までの距離を調べたところ上の表のようになった。(1)この結果から、空気中を伝わる音の速さは何m/sか求めよ。(2)光が見えてから5秒後に音が聞こえたとき、雷までの距離は約何mか。</div><div class="tbl-cap">稲光が見えてから雷鳴が聞こえるまでの時間と、雷までの距離</div><table class="rtbl"><thead><tr><th>時間[s]</th><th>距離[m]</th></tr></thead><tbody><tr><td>1</td><td>340</td></tr><tr><td>2</td><td>680</td></tr><tr><td>3</td><td>1020</td></tr><tr><td>4</td><td>1360</td></tr></tbody></table><div class="model"><b>模範解答</b>　(1)340m÷1s＝340m/s（どの行で計算しても340m/s）。(2)340m/s×5s＝1700m。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)340m/sと求めている</li><li>(1)距離÷時間で速さを計算している</li><li>(2)1700mと求めている</li></ul></div></div><div class="card" id="d24"><div class="qhead">問24　このグラフは、空気・水・鉄の中を音が伝わる速さを表したものである。(1)音が最も速く伝わる物質はどれか。(2)このグラフから、音の伝わる速さと物質の状態（気体・液体・固体）について気づくことを考察して書け。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">1438</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">2875</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">4312</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">5750</text>
+<rect x="76.0" y="231.1" width="78.0" height="12.9" fill="#5b8db8"/>
+<text x="115.0" y="227.1" font-size="10" fill="#333" text-anchor="middle">340</text>
+<text x="115.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">空気(15℃)</text>
+<rect x="206.0" y="187.1" width="78.0" height="56.9" fill="#5b8db8"/>
+<text x="245.0" y="183.1" font-size="10" fill="#333" text-anchor="middle">1500</text>
+<text x="245.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">水</text>
+<rect x="336.0" y="54.4" width="78.0" height="189.6" fill="#5b8db8"/>
+<text x="375.0" y="50.4" font-size="10" fill="#333" text-anchor="middle">5000</text>
+<text x="375.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">鉄</text>
+<text x="50" y="16" font-size="11" fill="#666">（m/s）</text>
+</svg><div class="model"><b>模範解答</b>　(1)鉄（約5000m/s）。(2)気体（空気）＜液体（水）＜固体（鉄）の順に音が速く伝わる。物質の粒子が密につまっている固体ほど音が速く伝わると考えられる。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)鉄と答えている</li><li>(2)気体＜液体＜固体の順に速いことを読み取っている</li><li>(2)固体ほど速い（粒子が密など）という考察がある</li></ul></div></div><div class="card" id="d25"><div class="qhead">問25　同じ太さ・同じ張りの弦を使い、弦の長さだけを変えてはじいたときの振動数を調べると上の表のようになった。(1)弦の長さと振動数にはどのような関係があるか。(2)弦を短くすると音の高さはどうなるか答えよ。</div><div class="tbl-cap">モノコードの弦の長さと振動数</div><table class="rtbl"><thead><tr><th>弦の長さ[cm]</th><th>振動数[Hz]</th></tr></thead><tbody><tr><td>60</td><td>200</td></tr><tr><td>40</td><td>300</td></tr><tr><td>30</td><td>400</td></tr><tr><td>24</td><td>500</td></tr></tbody></table><div class="model"><b>模範解答</b>　(1)弦の長さと振動数は反比例している（長さ×振動数＝60×200＝12000で一定）。(2)弦を短くすると振動数が大きくなるので、音は高くなる。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)反比例（積が一定）と答えている</li><li>(1)長さ×振動数＝一定に触れている</li><li>(2)高くなると答えている</li><li>(2)振動数が大きくなることと結びつけている</li></ul></div></div><div class="card" id="d26"><div class="qhead">問26　同じ長さ・同じ太さの弦につるすおもりの数（弦の張りの強さ）を変えて、はじいたときの振動数を調べると上の表のようになった。(1)弦の張りを強くすると振動数はどうなるか。(2)弦の張りを強くすると音の高さはどうなるか答えよ。</div><div class="tbl-cap">弦につるすおもりの数（弦の張り）と振動数</div><table class="rtbl"><thead><tr><th>おもりの数[個]</th><th>振動数[Hz]</th></tr></thead><tbody><tr><td>1</td><td>100</td></tr><tr><td>4</td><td>200</td></tr><tr><td>9</td><td>300</td></tr></tbody></table><div class="model"><b>模範解答</b>　(1)おもりを増やして弦の張りを強くすると振動数は大きくなる。(2)振動数が大きくなるので、音は高くなる。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)大きくなる（増える）と答えている</li><li>(2)高くなると答えている</li><li>(2)張りを強くする→振動数増→高い音、と関係づけている</li></ul></div></div><div class="card" id="d27"><div class="qhead">問27　光が空気中からガラスへ進むときの入射角と屈折角を測定すると上の表のようになった。(1)入射角と屈折角の大きさを比べると、どちらが大きいか。(2)この結果から、光が空気中からガラスへ進むとき、光は境界の面（法線）に対してどのように曲がるといえるか考察せよ。</div><div class="tbl-cap">光が空気中からガラスに入るときの入射角と屈折角</div><table class="rtbl"><thead><tr><th>入射角[度]</th><th>屈折角[度]</th></tr></thead><tbody><tr><td>0</td><td>0</td></tr><tr><td>30</td><td>19</td></tr><tr><td>45</td><td>28</td></tr><tr><td>60</td><td>35</td></tr></tbody></table><div class="model"><b>模範解答</b>　(1)いつも入射角のほうが屈折角より大きい。(2)光が空気中からガラスへ進むとき、屈折角は入射角より小さくなる。すなわち光は境界面に立てた垂線（法線）に近づくように曲がる。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)入射角のほうが大きいと答えている</li><li>(2)屈折角＜入射角であることを述べている</li><li>(2)法線に近づくように曲がる（曲がり方の向き）に触れている</li></ul></div></div><div class="card" id="d28"><div class="qhead">問28　焦点距離10cmの凸レンズで、物体の位置を変えてスクリーンにうつる像を調べると上の表のようになった（像はいずれも上下左右が逆向きの実像）。(1)物体をレンズに近づけていくと、スクリーンにできる像の大きさはどうなるか。(2)物体を焦点（レンズから10cm）より内側（レンズに近い側）に置くと、スクリーンに像はできるか。理由も書け。</div><div class="tbl-cap">焦点距離10cmの凸レンズによる物体の位置とスクリーンにできる像</div><table class="rtbl"><thead><tr><th>物体の位置[cm]</th><th>スクリーン上の像の位置[cm]</th><th>像の大きさ</th></tr></thead><tbody><tr><td>30</td><td>15</td><td>物体より小さい</td></tr><tr><td>20</td><td>20</td><td>物体と同じ</td></tr><tr><td>15</td><td>30</td><td>物体より大きい</td></tr></tbody></table><div class="model"><b>模範解答</b>　(1)物体をレンズに近づけるほど、スクリーンにできる像は大きくなる（像の位置もレンズから遠くなる）。(2)スクリーンには像はできない。焦点より内側に物体を置くと実像はできず、レンズをのぞくと物体より大きい正立の虚像が見えるようになるから。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)大きくなると答えている</li><li>(2)スクリーンに像はできないと答えている</li><li>(2)虚像になる（実像ができない）ためと理由を述べている</li></ul></div></div><div class="card" id="d29"><div class="qhead">問29　2本のばねA・Bに同じ大きさの力を加えて、それぞれののびを調べると上の表のようになった。(1)同じ力を加えたとき、のびやすい（やわらかい）のはどちらのばねか。(2)そう判断した理由を、表の数値を使って説明せよ。</div><div class="tbl-cap">2本のばねA・Bに加えた力とのび</div><table class="rtbl"><thead><tr><th>力[N]</th><th>ばねAののび[cm]</th><th>ばねBののび[cm]</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td></tr><tr><td>1</td><td>2</td><td>4</td></tr><tr><td>2</td><td>4</td><td>8</td></tr><tr><td>3</td><td>6</td><td>12</td></tr></tbody></table><div class="model"><b>模範解答</b>　(1)ばねB。(2)同じ1Nの力を加えたとき、ばねAは2cm、ばねBは4cmのびている。同じ力に対してのびが大きいばねBのほうがのびやすい（やわらかい）といえる。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)ばねBと答えている</li><li>(2)同じ力（例：1N）でAが2cm・Bが4cmと数値を挙げている</li><li>(2)同じ力でのびが大きいほどのびやすい、と理由づけている</li></ul></div></div><div class="card" id="d30"><div class="qhead">問30　3つの音A・B・Cをマイクにつないだオシロスコープで観察し、波形の振幅と振動数を読み取ると上の表のようになった。(1)最も大きい音はどれか。(2)最も高い音はどれか。それぞれ理由も書け。</div><div class="tbl-cap">オシロスコープで調べた3つの音A・B・Cの波形の特徴</div><table class="rtbl"><thead><tr><th>音</th><th>振幅[目盛り]</th><th>振動数[Hz]</th></tr></thead><tbody><tr><td>A</td><td>2</td><td>300</td></tr><tr><td>B</td><td>4</td><td>300</td></tr><tr><td>C</td><td>2</td><td>500</td></tr></tbody></table><div class="model"><b>模範解答</b>　(1)最も大きい音はB。振幅が最も大きい（4目盛り）から。音の大きさは振幅で決まる。(2)最も高い音はC。振動数が最も大きい（500Hz）から。音の高さは振動数で決まる。</div><div class="rubric"><b>採点ポイント</b><ul><li>(1)Bと答え、振幅が大きいからと理由づけている</li><li>(1)音の大きさ＝振幅で決まると理解している</li><li>(2)Cと答え、振動数が大きいからと理由づけている</li><li>(2)音の高さ＝振動数で決まると理解している</li></ul></div></div><div class="card" id="d31"><div class="qhead">問31　表を読み取り、P波の速さは何km/sか求めなさい。</div><div class="tbl-cap">ある地震の走時表（震源からの距離と地震波の到達にかかった時間）</div><table class="rtbl"><thead><tr><th>震源からの距離[km]</th><th>P波の到達時間[s]</th><th>S波の到達時間[s]</th></tr></thead><tbody><tr><td>40</td><td>5</td><td>10</td></tr><tr><td>80</td><td>10</td><td>20</td></tr><tr><td>120</td><td>15</td><td>30</td></tr><tr><td>160</td><td>20</td><td>40</td></tr></tbody></table><div class="model"><b>模範解答</b>　P波は40kmを5秒で伝わっているので、40÷5＝8。よってP波の速さは8km/s。（80÷10、120÷15、160÷20でもすべて8km/sで一定）</div><div class="rubric"><b>採点ポイント</b><ul><li>表から距離と時間の対応する組（例：40km・5秒）を正しく読み取っている</li><li>速さ＝距離÷時間で計算している</li><li>答えが8km/sで単位が付いている</li></ul></div></div><div class="card" id="d32"><div class="qhead">問32　初期微動継続時間（P波が届いてからS波が届くまでの時間）は震源からの距離に比例する。このことを使って、震源からの距離が200kmの地点での初期微動継続時間を求めなさい。</div><div class="tbl-cap">ある地震の走時表（震源からの距離と地震波の到達にかかった時間）</div><table class="rtbl"><thead><tr><th>震源からの距離[km]</th><th>P波の到達時間[s]</th><th>S波の到達時間[s]</th></tr></thead><tbody><tr><td>40</td><td>5</td><td>10</td></tr><tr><td>80</td><td>10</td><td>20</td></tr><tr><td>120</td><td>15</td><td>30</td></tr><tr><td>160</td><td>20</td><td>40</td></tr></tbody></table><div class="model"><b>模範解答</b>　初期微動継続時間はS波到達時間−P波到達時間。40kmで10−5＝5秒、80kmで20−10＝10秒…と、距離÷8になっている。200kmでは200÷8＝25秒。</div><div class="rubric"><b>採点ポイント</b><ul><li>初期微動継続時間＝S波到達−P波到達で表から値を求めている（例：40kmで5秒）</li><li>距離に比例する関係（距離÷8など比例定数）を見抜いている</li><li>答えが25秒で単位が付いている</li></ul></div></div><div class="card" id="d33"><div class="qhead">問33　このグラフを用いて、初期微動継続時間が8秒であった地点の震源からの距離は何kmか読み取りなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="52" y1="256.0" x2="440" y2="256.0" stroke="#eee"/>
+<text x="46" y="260.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="52" y1="198.5" x2="440" y2="198.5" stroke="#eee"/>
+<text x="46" y="202.5" font-size="10" fill="#666" text-anchor="end">6</text>
+<line x1="52" y1="141.0" x2="440" y2="141.0" stroke="#eee"/>
+<text x="46" y="145.0" font-size="10" fill="#666" text-anchor="end">12</text>
+<line x1="52" y1="83.5" x2="440" y2="83.5" stroke="#eee"/>
+<text x="46" y="87.5" font-size="10" fill="#666" text-anchor="end">17</text>
+<line x1="52" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="46" y="30.0" font-size="10" fill="#666" text-anchor="end">23</text>
+<polyline points="52.0,206.0 181.3,156.0 310.7,106.0 440.0,56.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<circle cx="52.0" cy="206.0" r="3" fill="#c0392b"/>
+<text x="52.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">40</text>
+<circle cx="181.3" cy="156.0" r="3" fill="#c0392b"/>
+<text x="181.3" y="272.0" font-size="9" fill="#333" text-anchor="middle">80</text>
+<circle cx="310.7" cy="106.0" r="3" fill="#c0392b"/>
+<text x="310.7" y="272.0" font-size="9" fill="#333" text-anchor="middle">120</text>
+<circle cx="440.0" cy="56.0" r="3" fill="#c0392b"/>
+<text x="440.0" y="272.0" font-size="9" fill="#333" text-anchor="middle">160</text>
+<text x="52" y="16" font-size="11" fill="#666">（秒）</text>
+</svg><div class="model"><b>模範解答</b>　グラフは原点を通る直線で、距離が40kmふえるごとに継続時間が5秒ふえている（継続時間＝距離÷8）。継続時間8秒のとき距離は8×8＝64km。</div><div class="rubric"><b>採点ポイント</b><ul><li>グラフが原点を通る比例（直線）であることをとらえている</li><li>距離と継続時間の比例関係（距離＝8×継続時間 など）を使っている</li><li>答えが64kmで単位が付いている</li></ul></div></div><div class="card" id="d34"><div class="qhead">問34　表を参考に、ドーム状の火山と傾斜がゆるやかな火山では、噴出する溶岩（火山灰）の色はどちらが白っぽいと考えられるか。マグマのねばりけと関連づけて説明しなさい。</div><div class="tbl-cap">いろいろな火山の形とマグマの性質</div><table class="rtbl"><thead><tr><th>火山の例</th><th>火山の形</th><th>マグマのねばりけ</th></tr></thead><tbody><tr><td>マウナロア（ハワイ）</td><td>傾斜がゆるやかな形</td><td>弱い</td></tr><tr><td>桜島</td><td>円すい形</td><td>中程度</td></tr><tr><td>昭和新山</td><td>ドーム状に盛り上がった形</td><td>強い</td></tr></tbody></table><div class="model"><b>模範解答</b>　マグマのねばりけが強いドーム状の火山（昭和新山）の方が白っぽい。ねばりけが強いマグマは二酸化ケイ素を多く含み無色鉱物が多いため白っぽく、ねばりけが弱いマグマは黒っぽくなる。</div><div class="rubric"><b>採点ポイント</b><ul><li>ドーム状（ねばりけの強い）火山の方が白っぽいと答えている</li><li>ねばりけの強さ（＝二酸化ケイ素の量／無色鉱物の割合）と色を結びつけて説明している</li><li>ねばりけが弱いと黒っぽくなる対比にも触れている（または論理が一貫している）</li></ul></div></div><div class="card" id="d35"><div class="qhead">問35　火山岩（流紋岩など）と深成岩（花こう岩など）では、岩石をつくる鉱物のつくり（組織）とそのでき方がちがう。それぞれの組織の名前とでき方のちがいを説明しなさい。</div><div class="tbl-cap">火成岩の分類</div><table class="rtbl"><thead><tr><th>でき方</th><th>白っぽい</th><th>中間</th><th>黒っぽい</th></tr></thead><tbody><tr><td>火山岩</td><td>流紋岩</td><td>安山岩</td><td>玄武岩</td></tr><tr><td>深成岩</td><td>花こう岩</td><td>閃緑岩</td><td>斑れい岩</td></tr></tbody></table><div class="model"><b>模範解答</b>　火山岩は斑状組織で、マグマが地表や地表近くで急に冷え固まってできる（細かい石基の中に大きな斑晶が散らばる）。深成岩は等粒状組織で、マグマが地下深くでゆっくり冷え固まってでき、大きな鉱物が同じくらいの大きさに並ぶ。</div><div class="rubric"><b>採点ポイント</b><ul><li>火山岩＝斑状組織、深成岩＝等粒状組織と正しく対応させている</li><li>火山岩は地表付近で急に冷える、深成岩は地下深くでゆっくり冷えると説明している</li><li>冷え方の速さと鉱物の大きさ（組織）の関係が結びついている</li></ul></div></div><div class="card" id="d36"><div class="qhead">問36　グラフから読み取れる二酸化ケイ素の割合と、それらの岩石をつくったマグマのねばりけの関係を説明しなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">20</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">40</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">60</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">80</text>
+<rect x="76.0" y="108.6" width="78.0" height="135.4" fill="#5b8db8"/>
+<text x="115.0" y="104.6" font-size="10" fill="#333" text-anchor="middle">50</text>
+<text x="115.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">玄武岩</text>
+<rect x="206.0" y="81.5" width="78.0" height="162.5" fill="#5b8db8"/>
+<text x="245.0" y="77.5" font-size="10" fill="#333" text-anchor="middle">60</text>
+<text x="245.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">安山岩</text>
+<rect x="336.0" y="54.4" width="78.0" height="189.6" fill="#5b8db8"/>
+<text x="375.0" y="50.4" font-size="10" fill="#333" text-anchor="middle">70</text>
+<text x="375.0" y="260.0" font-size="10" fill="#333" text-anchor="middle">流紋岩</text>
+<text x="50" y="16" font-size="11" fill="#666">（%）</text>
+</svg><div class="model"><b>模範解答</b>　二酸化ケイ素の割合は玄武岩50％、安山岩60％、流紋岩70％と大きくなっている。二酸化ケイ素を多く含むマグマほどねばりけが強く、流紋岩をつくったマグマが最もねばりけが強い（岩石の色も白っぽくなる）。</div><div class="rubric"><b>採点ポイント</b><ul><li>グラフから玄武岩→安山岩→流紋岩の順に二酸化ケイ素が増える（約50→60→70％）と読み取っている</li><li>二酸化ケイ素が多いほどマグマのねばりけが強いと述べている</li><li>流紋岩をつくったマグマが最もねばりけが強い（白っぽい）と対応づけている</li></ul></div></div><div class="card" id="d37"><div class="qhead">問37　下の泥の層から上のれきの層へと堆積していく間に、この地点の海の深さはどのように変化したと考えられるか。理由とともに説明しなさい。</div><div class="tbl-cap">あるがけで観察された地層（下ほど古い）</div><table class="rtbl"><thead><tr><th>層の位置</th><th>地層をつくる粒</th><th>粒の大きさ</th></tr></thead><tbody><tr><td>上（新しい）</td><td>れき</td><td>大きい（直径2mm以上）</td></tr><tr><td>中</td><td>砂</td><td>中くらい</td></tr><tr><td>下（古い）</td><td>泥</td><td>小さい（直径0.06mm以下）</td></tr></tbody></table><div class="model"><b>模範解答</b>　だんだん浅くなった（陸に近づいた）。粒の小さい泥は岸から遠い深い海の底に、粒の大きいれきは岸に近い浅い所に堆積する。下の泥→上のれきと変化しているので、古い時代から新しい時代へ海が浅くなっていったと考えられる。</div><div class="rubric"><b>採点ポイント</b><ul><li>「だんだん浅くなった（岸に近づいた）」と答えている</li><li>粒が小さいものほど沖（深い所）、大きいものほど岸（浅い所）に堆積するという原則を根拠にしている</li><li>下（古い）泥→上（新しい）れきという順序を使って説明している</li></ul></div></div><div class="card" id="d38"><div class="qhead">問38　ある地層からアンモナイトの化石が見つかった。この地層ができた地質年代を答え、また、このように地層ができた年代を推定できる化石を何というか答えなさい。</div><div class="tbl-cap">地質年代を知る手がかりとなる化石</div><table class="rtbl"><thead><tr><th>化石</th><th>栄えた地質年代</th></tr></thead><tbody><tr><td>サンヨウチュウ</td><td>古生代</td></tr><tr><td>アンモナイト</td><td>中生代</td></tr><tr><td>ビカリア</td><td>新生代</td></tr></tbody></table><div class="model"><b>模範解答</b>　地質年代は中生代。地層ができた年代を知る手がかりになる化石を示準化石という（限られた年代に広く栄えて、短期間で栄えて絶えた生物の化石）。</div><div class="rubric"><b>採点ポイント</b><ul><li>地質年代を中生代と答えている</li><li>このような化石を示準化石と答えている</li><li>（加点）示準化石は広い範囲に短い期間栄えた生物であることに触れている</li></ul></div></div><div class="card" id="d39"><div class="qhead">問39　グラフから、震央（震源の真上の地点）に最も近いと考えられるのはどの地点か答え、そう判断した理由を書きなさい。</div><svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" class="fig">
+<rect width="460" height="300" fill="#fffdf8"/>
+<line x1="50" y1="244" x2="440" y2="244" stroke="#3a3a3a"/>
+<line x1="50" y1="244.0" x2="440" y2="244.0" stroke="#eee"/>
+<text x="44" y="248.0" font-size="10" fill="#666" text-anchor="end">0</text>
+<line x1="50" y1="189.5" x2="440" y2="189.5" stroke="#eee"/>
+<text x="44" y="193.5" font-size="10" fill="#666" text-anchor="end">1</text>
+<line x1="50" y1="135.0" x2="440" y2="135.0" stroke="#eee"/>
+<text x="44" y="139.0" font-size="10" fill="#666" text-anchor="end">3</text>
+<line x1="50" y1="80.5" x2="440" y2="80.5" stroke="#eee"/>
+<text x="44" y="84.5" font-size="10" fill="#666" text-anchor="end">4</text>
+<line x1="50" y1="26.0" x2="440" y2="26.0" stroke="#eee"/>
+<text x="44" y="30.0" font-size="10" fill="#666" text-anchor="end">6</text>
+<rect x="69.5" y="54.4" width="58.5" height="189.6" fill="#5b8db8"/>
+<text x="98.8" y="50.4" font-size="10" fill="#333" text-anchor="middle">5</text>
+<text x="98.8" y="260.0" font-size="10" fill="#333" text-anchor="middle">A地点</text>
+<rect x="167.0" y="92.3" width="58.5" height="151.7" fill="#5b8db8"/>
+<text x="196.2" y="88.3" font-size="10" fill="#333" text-anchor="middle">4</text>
+<text x="196.2" y="260.0" font-size="10" fill="#333" text-anchor="middle">B地点</text>
+<rect x="264.5" y="130.3" width="58.5" height="113.7" fill="#5b8db8"/>
+<text x="293.8" y="126.3" font-size="10" fill="#333" text-anchor="middle">3</text>
+<text x="293.8" y="260.0" font-size="10" fill="#333" text-anchor="middle">C地点</text>
+<rect x="362.0" y="168.2" width="58.5" height="75.8" fill="#5b8db8"/>
+<text x="391.2" y="164.2" font-size="10" fill="#333" text-anchor="middle">2</text>
+<text x="391.2" y="260.0" font-size="10" fill="#333" text-anchor="middle">D地点</text>
+<text x="50" y="16" font-size="11" fill="#666">（震度）</text>
+</svg><div class="model"><b>模範解答</b>　A地点。一般に震央に近い地点ほどゆれが大きく震度が大きくなる。A地点の震度が5で最も大きいので、震央に最も近いと考えられる。</div><div class="rubric"><b>採点ポイント</b><ul><li>A地点と答えている</li><li>震央に近いほど震度（ゆれ）が大きくなるという関係を理由にしている</li><li>グラフでA地点の震度が最大であることを根拠にしている</li></ul></div></div><div class="card" id="d40"><div class="qhead">問40　表から、P波の速さと、この地震が発生した時刻を求めなさい。</div><div class="tbl-cap">ある地震のP波の到達時刻（2つの観測点）</div><table class="rtbl"><thead><tr><th>観測点</th><th>震源からの距離[km]</th><th>P波の到達時刻</th></tr></thead><tbody><tr><td>X</td><td>80</td><td>9時0分10秒</td></tr><tr><td>Y</td><td>160</td><td>9時0分20秒</td></tr></tbody></table><div class="model"><b>模範解答</b>　P波の速さ：距離の差160−80＝80km、到達時刻の差20−10＝10秒より、80÷10＝8km/s。地震発生時刻：X地点は80km÷8km/s＝10秒でP波が届くので、到達時刻9時0分10秒の10秒前、すなわち9時0分0秒。</div><div class="rubric"><b>採点ポイント</b><ul><li>2地点の距離の差と時刻の差からP波の速さ8km/sを求めている</li><li>震源距離÷速さでP波の伝わる時間（10秒）を求めている</li><li>発生時刻を9時0分0秒と正しく求めている</li></ul></div></div><footer>地域教育工房</footer></body></html>
